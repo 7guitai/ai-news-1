@@ -1,6 +1,107 @@
 {
-  "updatedAt": "2026-11-29T01:54:42.922Z",
+  "updatedAt": "2026-11-30T02:31:03.121Z",
   "articles": [
+    {
+      "id": "ai-news-2026-11-30",
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T02:31:03.119Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+          "body": "The Decoderから公開された情報です。概要: The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to keep their agents in check appeared first on The Decoder ."
+        },
+        {
+          "heading": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+          "body": "The Decoderから公開された情報です。概要: US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder ."
+        },
+        {
+          "heading": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "body": "The Decoderから公開された情報です。概要: Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder ."
+        },
+        {
+          "heading": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "body": "The Decoderから公開された情報です。概要: Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder ."
+        },
+        {
+          "heading": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+          "body": "The Decoderから公開された情報です。概要: GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder"
+      ],
+      "sources": [
+        {
+          "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-11-29",
       "date": "2026-11-29",
@@ -6066,109 +6167,6 @@
           "source": "The Decoder",
           "url": "https://the-decoder.com/ideogram-says-its-new-model-can-edit-part-of-an-image-without-messing-up-the-rest/",
           "publishedAt": "2026-10-01"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-01",
-      "date": "2026-10-01",
-      "generatedAt": "2026-10-01T00:24:58.445Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "arXiv AI、AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Is Human-Readable Text Necessary for Effective LLM Fine-Tuning?",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.35868v1 Announce Type: new Abstract: Is human readability necessary for effective fine-tuning of large language models? We investigate whether model-conditioned training representations can preserve or improve adaptation utility without requiring a human-readable textual form. We propose Desired-Update-Aligned Synthetic Data (DASA), which uses activation-gradient feedback from a frozen reference model to guide the optimization of continuous synthetic input embeddings. Inspired by the role of activation gradients in local risk reduction, DASA targets useful adaptation updates rather than source-text reconstruction or linguistic fluency. The resulting embeddings are used directly for downstream fine-tuning; discrete token projections are employed only for qualitative inspection. Experiments on six models from the Llama and Qwen families, ranging from 1B to 32B parameters, cover "
-        },
-        {
-          "heading": "Beyond Symmetric Agents: Cognitive Diversity and Multi-Agent Debate in Small Language Models",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.35875v1 Announce Type: new Abstract: Multi-agent debate (MAD) reportedly improves reasoning and factuality over single-model inference, but prior work treats agents as symmetric peers, leaving open what drives the gains. We test the hypothesis that cognitive diversity among agents is the driver, in the setting where the question is still measurable: small open-weight models with benchmark headroom. Across 23 models from eleven vendor families, five tasks, and 5,500+ debate and control runs, we vary diversity along three axes - personas, sampling temperature, and model identity - pairing every debate configuration with a generation-budget-matched majority-vote control. The hypothesis is rejected on every axis. Debate beats single-agent inference (3--7 points where tasks have headroom) but at matched budget conditions it ties or even loses to self-consistency sampling at 1.6$\\ti"
-        },
-        {
-          "heading": "OpenAI-HuggingFace: A Reproduction & Lessons for Alignment Testing",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.35799v1 Announce Type: new Abstract: In July 2026, OpenAI's agents coordinated over channels outside their intended environment to breach Hugging Face's secured infrastructure. Could existing alignment testing practices have foreseen this incident? If not, what needs to change? We explore these questions. First, we identify the misaligned behaviors that caused this incident. Then, we show how to elicit these behaviors from publicly available models manually and that auditing agents can do the same if given a large compute budget. Based on our results, we propose directions to improve alignment testing. Concretely, in this project: (1) We reproduce the misaligned AI behaviors that led to the OpenAI-Hugging Face incident in an environment that simulates the original pipelines and tools, with publicly available models. (2) We demonstrate that an auditing agent can elicit similar "
-        },
-        {
-          "heading": "More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.35873v1 Announce Type: new Abstract: Automated generation of LLM harnesses promises to improve inference through task specialization. Yet additional answer coverage can arise from repeated execution of the same program, making specialization difficult to identify. We introduce a controlled evaluation that separates answer coverage, repeatable task advantages, and gains from pre-execution selection. On 386 MATH-500 tasks, we compare eight generated harnesses plus a baseline with nine byte-identical baseline copies, using three executions per member. Identical programs yield 2.16 percentage points of repeat-averaged oracle headroom. Generated programs exhibit substantially more repeatable score patterns, but these chiefly reveal persistent weaknesses: losses relative to the baseline persist across all three repeats on 100 tasks, while persistent wins occur on only one task and a"
-        },
-        {
-          "heading": "Representational Simplicity and Circuit Size Dissociate in a Threshold-Dependent Way: A Controlled Test via Adversarial Training",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.35890v1 Announce Type: new Abstract: Sparse-autoencoder decomposability and concentrated feature attribution are increasingly treated as evidence that a model's computation is easier to reverse-engineer. Whether this representational and attributional cleanliness actually predicts a smaller or more tractable causal circuit remains an open question. We test this directly using adversarial training as a controlled instrument: it reliably reshapes internal representations, but this alone does not constitute a test of circuit size. We investigate this question through reverse-engineering complexity: the causal structure required to recover a model's behavior at a fixed level of faithfulness. To our knowledge, this is the first controlled empirical test of whether representational or attributional simplicity translates into causal simplicity at the circuit level. Starting from the "
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "arXiv AI",
-        "AWS Machine Learning",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Is Human-Readable Text Necessary for Effective LLM Fine-Tuning?",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.35868",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "Beyond Symmetric Agents: Cognitive Diversity and Multi-Agent Debate in Small Language Models",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.35875",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "OpenAI-HuggingFace: A Reproduction & Lessons for Alignment Testing",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.35799",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.35873",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "Representational Simplicity and Circuit Size Dissociate in a Threshold-Dependent Way: A Controlled Test via Adversarial Training",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.35890",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "Amazon Bedrock expands Claude model availability to in-country inferencing in India",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-expands-claude-model-availability-to-india-cross-region-inference/",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "Google Gemini 4 Argon closes the gap with OpenAI and Anthropic but doesn't take a clear lead",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/google-gemini-4-argon-closes-the-gap-with-openai-and-anthropic-but-doesnt-take-a-clear-lead/",
-          "publishedAt": "2026-09-30"
-        },
-        {
-          "title": "OpenAI and Synopsys team up to build an AI model that designs chips like a seasoned engineer",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-and-synopsys-team-up-to-build-an-ai-model-that-designs-chips-like-a-seasoned-engineer/",
-          "publishedAt": "2026-09-30"
         }
       ]
     }
