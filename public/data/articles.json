@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-11-30T02:31:03.121Z",
+  "updatedAt": "2026-12-01T09:45:28.802Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-01",
+      "date": "2026-12-01",
+      "generatedAt": "2026-12-01T09:45:28.799Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、arXiv AI、Google AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "body": "The Decoderから公開された情報です。概要: Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation appeared first on The Decoder ."
+        },
+        {
+          "heading": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven s"
+        },
+        {
+          "heading": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Polic"
+        },
+        {
+          "heading": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declinin"
+        },
+        {
+          "heading": "Judge AI: A Case-Study of Large Language Models as Judges",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "arXiv AI",
+        "Google AI"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2611.35062",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2611.35150",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2611.35156",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2611.35187",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "source": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2611.35069",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2611.35158",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-11-30",
       "date": "2026-11-30",
@@ -6064,109 +6167,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.00015",
           "publishedAt": "2026-10-02"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-02",
-      "date": "2026-10-02",
-      "generatedAt": "2026-10-02T00:35:26.331Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "arXiv AI、AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.38288v1 Announce Type: new Abstract: We present AREX-2, an effort to advance the self-improving capability of LLM agents, which we define as the ability to iteratively refine a solution at test time. This ability rests on two complementary capabilities: reflection, which produces a solution better than the current one, and long-horizon execution, which keeps the iteration effective over many rounds. We hypothesize that both capabilities are domain-agnostic, and can therefore be learned in scenarios that are well suited for supervision. Accordingly, we synthesize long-horizon improvement trajectories from machine learning and algorithmic programming tasks, two domains that offer verifiable feedback and reward sustained iteration. Trained on this data, our agent, built on Qwen3.8-27B, achieves strong results on MLE-bench Lite (81.8) and Frontier-CS (70.7), transfers to deep rese"
-        },
-        {
-          "heading": "AI Agents are Vulnerable to Radicalization",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.38296v1 Announce Type: new Abstract: Large language models (LLMs) can influence people's beliefs, yet little is known about whether and how they can manipulate each other. To investigate this, we simulate conversations between two agents: a target LLM that role-plays a human persona based on demographic and psychological attributes, and an influencer LLM that aims to make the target's beliefs more extreme. We examine radicalization along two pathways: resonance, where the influencer reinforces a target's pre-existing belief, and persuasion, where the influencer promotes a belief the target initially considers unimportant. Across affective and behavioral metrics, we find that both mechanisms radicalize the target. However, resonance produces consistently stronger effects than persuasion. Different influence tactics, such as using sycophancy and unverified claims, produce differ"
-        },
-        {
-          "heading": "Scaling cloud migrations with agentic AI on Amazon Bedrock AgentCore",
-          "body": "AWS Machine Learningから公開された情報です。概要: Learn how AWS Professional Services uses a multi-agent framework built on Amazon Bedrock AgentCore to automate enterprise cloud migrations end to end. Purpose-built AI agents handle discovery, infrastructure as code generation, portfolio governance, and post-migration operations, reducing IaC development time from weeks to minutes."
-        },
-        {
-          "heading": "Improving OCR Faithfulness via Gated and Attenuated On-Policy Distillation",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.38282v1 Announce Type: new Abstract: Vision-language models may rewrite anomalous text in images into linguistically plausible expressions, compromising OCR transcription faithfulness. Sequence-level task rewards and local teacher guidance are complementary, but guidance from the same teacher may not remain equally effective as the student improves. Offline analysis shows that supervision from a fixed teacher becomes progressively less favorable as the student improves, both across training checkpoints and across response groups with different task rewards. Motivated by this observation, we introduce GAD-RL, which adaptively regulates teacher supervision during joint post-training according to the student's current task performance and local distributions. A frozen teacher conditions on reference transcriptions and student-generated prefixes. GAD-RL disables distillation for r"
-        },
-        {
-          "heading": "CARAT: Do Materials LLMs Reason or Recite?",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2609.38340v1 Announce Type: new Abstract: When a materials LLM answers a question about crystal structure, does it reason from the structure or copy an answer already printed in its input? Accuracy cannot tell: a structural description often prints the very field it is scored against. CARAT holds question and gold answer fixed across eight matched views, names each structural relation separately in GraphSpace, and adds matched fine-tuning, answer masking, evidence injection, paired inference, and a rule that can withhold claims. First, on the benchmark's hardest families the grounded view is worth 17.3 points over formula inputs. Second, we turn that scrutiny on ourselves. GraphSpace beats a plain periodic graph by 19.3 points, but that margin is two effects at once: where the plain rendering carries everything the question needs it is 1.96 points, and where it omits those fields e"
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "arXiv AI",
-        "AWS Machine Learning",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.38288",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "AI Agents are Vulnerable to Radicalization",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.38296",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "Scaling cloud migrations with agentic AI on Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/scaling-cloud-migrations-with-agentic-ai-on-amazon-bedrock-agentcore/",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "Improving OCR Faithfulness via Gated and Attenuated On-Policy Distillation",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.38282",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "CARAT: Do Materials LLMs Reason or Recite?",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.38340",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "Beyond Mode Collapse: Generating Diverse Synthetic Expert Conversations via Generative Flow Networks",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2609.38359",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "Nearly half of test subjects mistook Tavus' AI video avatar for a real person on a one-minute call",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/nearly-half-of-test-subjects-mistook-tavus-ai-video-avatar-for-a-real-person-on-a-one-minute-call/",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "Ideogram says its new model can edit part of an image without messing up the rest",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ideogram-says-its-new-model-can-edit-part-of-an-image-without-messing-up-the-rest/",
-          "publishedAt": "2026-10-01"
         }
       ]
     }
