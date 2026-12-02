@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-01T09:45:28.802Z",
+  "updatedAt": "2026-12-02T16:36:44.085Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-03",
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-02T16:36:44.079Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、MIT Technology Review AI、Google AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+          "body": "The Decoderから公開された情報です。概要: AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The article Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028 appeared first on The Decoder ."
+        },
+        {
+          "heading": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+          "body": "The Decoderから公開された情報です。概要: Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerable to existing therapies. The article Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior appeared first on The Decoder ."
+        },
+        {
+          "heading": "Building the next cognitive network",
+          "body": "MIT Technology Review AIから公開された情報です。概要: For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…"
+        },
+        {
+          "heading": "Raising the stakes for enterprise networks with AI modernization",
+          "body": "MIT Technology Review AIから公開された情報です。概要: Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…"
+        },
+        {
+          "heading": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+          "body": "The Decoderから公開された情報です。概要: In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "MIT Technology Review AI",
+        "Google AI"
+      ],
+      "sources": [
+        {
+          "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Building the next cognitive network",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "Raising the stakes for enterprise networks with AI modernization",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "source": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-01",
       "date": "2026-12-01",
@@ -6064,109 +6167,6 @@
           "source": "The Decoder",
           "url": "https://the-decoder.com/muse-gadgets-turns-ai-hardware-into-an-open-source-diy-project/",
           "publishedAt": "2026-10-03"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-03",
-      "date": "2026-10-03",
-      "generatedAt": "2026-10-03T00:14:58.917Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、arXiv AI、The Decoder、Hugging Faceなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Fine-tune a search agent with multi-turn RL on Amazon SageMaker AI",
-          "body": "AWS Machine Learningから公開された情報です。概要: Fine-tuning teaches a small search agent your tools and environment, giving it the reliability of a frontier model at lower latency and cost. In this post, we fine-tune an LLM-powered search agent with multi-turn reinforcement learning (MTRL) on Amazon SageMaker AI and share the gains we measured in retrieval quality and reliability."
-        },
-        {
-          "heading": "Heavy-Tailed Memory Traces in Long-Horizon Language Agents",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.00010v1 Announce Type: new Abstract: Long-horizon language agents increasingly rely on external memory as a frozen world model, yet current memory systems are usually judged only by task success or token cost. We argue that the missing object is the shape of memory use: under finite context and repeated retrieval, agent memory can concentrate on a small core while leaving rare states in a long tail where prediction errors accumulate. We study this effect through a conservative tail audit and find that concentration is reproducible but policy-dependent. Random-walk agents produce log-normal-compatible retrieval artifacts, whereas semantic LLM policies yield the strongest truncated-power-law-compatible core--tail traces. Motivated by this audit, we propose Core--Tail World Model (CTWM), a rank-based memory controller that allocates prompt budget with a single exponent $\\tau$ whi"
-        },
-        {
-          "heading": "When Do Causal World Models Help Modular LLM Agents",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.00012v1 Announce Type: new Abstract: LLM agents increasingly act through modular systems, such as order, payment, inventory, and shipment services, where actions in one module change which transitions are valid in another. Standard world models usually fit observational traces, but this is not the quantity needed for intervention-time planning: a trace may show that payment precedes shipment without identifying whether payment authorizes shipment, inventory mediates the effect, or a hidden trigger explains both. We study this gap through FedCausalCompose, a causal world-model framework for modular LLM agents in which local actions provide intervention-response evidence for cross-module interfaces. We first show that observational world models incur an irreducible interventional error under unblocked back-door paths, that interface recovery improves with intervention-response c"
-        },
-        {
-          "heading": "Measuring the Microtask Eligibility Gap: When Is an Off-the-Shelf SLM Enough for an Agent Harness?",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.00025v1 Announce Type: new Abstract: Agent harnesses increasingly want to run small language models (SLMs) on the microtasks around a frontier large language model (LLM) planner: auto-approving shell commands, writing memory, selecting tools, ranking past turns. We ask whether off-the-shelf SLMs meet practitioner-defined thresholds and, when they fail, why, and whether quantization changes the answer. We build a benchmark of 4 such microtasks with fixed prompts and automatic metrics, each with a pre-specified threshold $\\tau$ anchored to a cheap non-LLM baseline and a CI-aware eligibility rule (a configuration passes only if its confidence bound clears $\\tau$). Sweeping Qwen3 0.6/1.7/4/8B at their best (FP16, greedy, one frozen prompt, no tuning), we find an eligibility gap: 0 of 16 (4 tasks $\\times$ 4 models) configurations pass (verified by checking the raw outputs and parse"
-        },
-        {
-          "heading": "Cloudflare says its new Clef model means humans no longer need to be in the loop for AI agents",
-          "body": "The Decoderから公開された情報です。概要: With Clef and Clef-flash, Cloudflare is challenging TypeSafe AI's Jev decision model. Clef-flash delivers classifications in about 39 milliseconds, making it more than ten times faster than Jev. Both models are built on Qwen, licensed under Apache 2.0, and designed to let AI agents make structured decisions without generating text. The article Cloudflare says its new Clef model means humans no longer need to be in the loop for AI agents appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "arXiv AI",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Fine-tune a search agent with multi-turn RL on Amazon SageMaker AI",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/fine-tune-a-search-agent-with-multi-turn-rl-on-amazon-sagemaker-ai/",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "Heavy-Tailed Memory Traces in Long-Horizon Language Agents",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.00010",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "When Do Causal World Models Help Modular LLM Agents",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.00012",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "Measuring the Microtask Eligibility Gap: When Is an Off-the-Shelf SLM Enough for an Agent Harness?",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.00025",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "Cloudflare says its new Clef model means humans no longer need to be in the loop for AI agents",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/cloudflare-says-its-new-clef-model-means-humans-no-longer-need-to-be-in-the-loop-for-ai-agents/",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "Microsoft AI releases new transcription and text-to-speech models for voice agents",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/microsoft-ai-releases-new-transcription-and-text-to-speech-models-for-voice-agents/",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "From Proposal to Verified Effect: Praxa, an Evidence-Bound Harness for Governed AI Agent Execution",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.00015",
-          "publishedAt": "2026-10-02"
         }
       ]
     }
