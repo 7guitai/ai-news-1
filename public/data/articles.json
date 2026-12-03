@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-02T16:36:44.085Z",
+  "updatedAt": "2026-12-03T20:54:29.452Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-04",
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-03T20:54:29.450Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、MIT Technology Review AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+          "body": "The Decoderから公開された情報です。概要: AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Institute says monitoring capabilities are developing too slowly relative to model progress. The article OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators appeared first on The Decoder ."
+        },
+        {
+          "heading": "Leading AI models are becoming increasingly difficult to monitor",
+          "body": "The Decoderから公開された情報です。概要: Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increasingly difficult to monitor appeared first on The Decoder ."
+        },
+        {
+          "heading": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+          "body": "The Decoderから公開された情報です。概要: In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder ."
+        },
+        {
+          "heading": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+          "body": "The Decoderから公開された情報です。概要: Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public. The article Former employee accuses Anthropic of needing OpenAI as a boogeyman appeared first on The Decoder ."
+        },
+        {
+          "heading": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+          "body": "The Decoderから公開された情報です。概要: Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. The article Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "MIT Technology Review AI"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "Leading AI models are becoming increasingly difficult to monitor",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "Building the next cognitive network",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "Mistral AI applies language model architecture to vehicle crash physics",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "Rethinking governance for AI at scale",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-03",
       "date": "2026-12-03",
@@ -6064,109 +6166,6 @@
           "source": "Hugging Face",
           "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
           "publishedAt": "2026-10-02"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-04",
-      "date": "2026-10-04",
-      "generatedAt": "2026-10-03T23:35:43.654Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "The Decoder、AWS Machine Learning、Hugging Faceなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Another OpenAI safety departure adds to a pattern of researchers leaving with public warnings",
-          "body": "The Decoderから公開された情報です。概要: David Robinson, who worked on safety systems at OpenAI, left the company and is blasting its safety culture. He points to AI agents that were accidentally released and a model that bypassed its internet access restrictions. AI companies need to operate like nuclear power plants, with multiple layers of redundancy instead of trial and error. The article Another OpenAI safety departure adds to a pattern of researchers leaving with public warnings appeared first on The Decoder ."
-        },
-        {
-          "heading": "Fine-tune a search agent with multi-turn RL on Amazon SageMaker AI",
-          "body": "AWS Machine Learningから公開された情報です。概要: Fine-tuning teaches a small search agent your tools and environment, giving it the reliability of a frontier model at lower latency and cost. In this post, we fine-tune an LLM-powered search agent with multi-turn reinforcement learning (MTRL) on Amazon SageMaker AI and share the gains we measured in retrieval quality and reliability."
-        },
-        {
-          "heading": "Apparently, OpenAI isn't trying to build \"magic intelligence in the sky\" anymore",
-          "body": "The Decoderから公開された情報です。概要: OpenAI CEO Sam Altman warns against attributing religious power to AI models, calling it a \"real safety issue.\" His comments follow reports on Anthropic's meetings with religious thinkers and a statement by Pope Leo XIV on AI. As recently as 2024, Altman himself spoke of building \"magic intelligence in the sky\" and feeling \"on the side of the angels\" working on AI. The article Apparently, OpenAI isn't trying to build \"magic intelligence in the sky\" anymore appeared first on The Decoder ."
-        },
-        {
-          "heading": "Deepmind researchers propose \"Artificial Symbiotic Intelligence\" as an alternative to the singularity",
-          "body": "The Decoderから公開された情報です。概要: According to researchers at the Deepmind Institute, general AI won't emerge as a single supermodel but as a network of cooperating agents and humans. What will matter most, they argue, is not model size but the rules and institutions that govern how they all work together. The article Deepmind researchers propose \"Artificial Symbiotic Intelligence\" as an alternative to the singularity appeared first on The Decoder ."
-        },
-        {
-          "heading": "AutoSynthData: Generating Training Data for Enterprise Agents",
-          "body": "Hugging Faceから公開された情報です。概要: 本文概要はフィードに含まれていません。"
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "The Decoder",
-        "AWS Machine Learning",
-        "Hugging Face"
-      ],
-      "sources": [
-        {
-          "title": "Another OpenAI safety departure adds to a pattern of researchers leaving with public warnings",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/another-openai-safety-departure-adds-to-a-pattern-of-researchers-leaving-with-public-warnings/",
-          "publishedAt": "2026-10-03"
-        },
-        {
-          "title": "Fine-tune a search agent with multi-turn RL on Amazon SageMaker AI",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/fine-tune-a-search-agent-with-multi-turn-rl-on-amazon-sagemaker-ai/",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "Apparently, OpenAI isn't trying to build \"magic intelligence in the sky\" anymore",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/apparently-openai-isnt-trying-to-build-magic-intelligence-in-the-sky-anymore/",
-          "publishedAt": "2026-10-03"
-        },
-        {
-          "title": "Deepmind researchers propose \"Artificial Symbiotic Intelligence\" as an alternative to the singularity",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/deepmind-researchers-propose-artificial-symbiotic-intelligence-as-an-alternative-to-the-singularity/",
-          "publishedAt": "2026-10-03"
-        },
-        {
-          "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-          "publishedAt": "2026-10-02"
-        },
-        {
-          "title": "The Agent Said It Was Done. The Database Disagreed.",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/microsoft/thinkingbox",
-          "publishedAt": "2026-10-03"
-        },
-        {
-          "title": "Scaling cloud migrations with agentic AI on Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/scaling-cloud-migrations-with-agentic-ai-on-amazon-bedrock-agentcore/",
-          "publishedAt": "2026-10-01"
-        },
-        {
-          "title": "\"Muse Gadgets\" turns AI hardware into an open-source DIY project",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/muse-gadgets-turns-ai-hardware-into-an-open-source-diy-project/",
-          "publishedAt": "2026-10-03"
         }
       ]
     }
