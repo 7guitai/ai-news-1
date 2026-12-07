@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-06T02:09:07.416Z",
+  "updatedAt": "2026-12-07T02:19:29.095Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-07",
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T02:19:29.091Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、AWS Machine Learning、Hugging Faceなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "AI models may be building Plato's vision of one shared factual world",
+          "body": "The Decoderから公開された情報です。概要: Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder ."
+        },
+        {
+          "heading": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+          "body": "The Decoderから公開された情報です。概要: Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder ."
+        },
+        {
+          "heading": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+          "body": "The Decoderから公開された情報です。概要: An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder ."
+        },
+        {
+          "heading": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+          "body": "The Decoderから公開された情報です。概要: In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder ."
+        },
+        {
+          "heading": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+          "body": "The Decoderから公開された情報です。概要: Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "AWS Machine Learning",
+        "Hugging Face"
+      ],
+      "sources": [
+        {
+          "title": "AI models may be building Plato's vision of one shared factual world",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "title": "Less news coverage pushed Claude users to seek more voting guidance",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+          "publishedAt": "2026-12-06"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-06",
       "date": "2026-12-06",
@@ -6063,109 +6166,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.06914",
           "publishedAt": "2026-10-07"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-07",
-      "date": "2026-10-07",
-      "generatedAt": "2026-10-07T00:28:05.064Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "OpenAI、AWS Machine Learning、MIT Technology Review AI、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Advancing computer use with Ironclad",
-          "body": "OpenAIから公開された情報です。概要: Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work."
-        },
-        {
-          "heading": "Introducing GLM 5.3 on Amazon Bedrock",
-          "body": "AWS Machine Learningから公開された情報です。概要: GLM 5.3 from Z.ai is now available on Amazon Bedrock: a 753B-parameter mixture-of-experts model built for coding and long-horizon agentic tasks. Learn how to invoke it with the OpenAI-compatible APIs, cut cost and latency with prompt caching, and run an authorized security test with the open-source Strix agent."
-        },
-        {
-          "heading": "New agent skill: Amazon SageMaker optimized generative AI inference for your coding agent",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker optimized generative AI inference introduces the aws-ai-ml skill through the Agent Toolkit for AWS, giving coding agents like Kiro, Claude Code, and Codex deep expertise in inference optimization and benchmarking. Describe what you want, and your agent generates executable SageMaker Python SDK v3 code to benchmark, recommend, and compare deployments."
-        },
-        {
-          "heading": "Bringing predictive analytics to the agentic AI era",
-          "body": "MIT Technology Review AIから公開された情報です。概要: In 2026, the question for enterprise AI is no longer whether predictive models can outperform statistical forecasts—that argument is settled. The big question now is how to enable predictive systems to act on their own conclusions without drifting from business intent. The frontier has moved from prediction to autonomous decision making, and the gap between…"
-        },
-        {
-          "heading": "Google claims EmbeddingGemma 2 outperforms rival embedding models twice its size",
-          "body": "The Decoderから公開された情報です。概要: Google released EmbeddingGemma 2, an open model with 740 million parameters that converts text, images, video, audio, and code into vectors. It runs on-device, needs only about 191 MB of RAM, and outperforms some competing models twice its size, according to Google. Paired with a small open model like Gemma 4, it can run offline RAG apps without sending data to external servers. The article Google claims EmbeddingGemma 2 outperforms rival embedding models twice its size appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "OpenAI",
-        "AWS Machine Learning",
-        "MIT Technology Review AI"
-      ],
-      "sources": [
-        {
-          "title": "Advancing computer use with Ironclad",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-          "publishedAt": "2026-10-06"
-        },
-        {
-          "title": "Introducing GLM 5.3 on Amazon Bedrock",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-3-on-amazon-bedrock/",
-          "publishedAt": "2026-10-05"
-        },
-        {
-          "title": "New agent skill: Amazon SageMaker optimized generative AI inference for your coding agent",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/new-agent-skill-amazon-sagemaker-optimized-generative-ai-inference-for-your-coding-agent/",
-          "publishedAt": "2026-10-05"
-        },
-        {
-          "title": "Bringing predictive analytics to the agentic AI era",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/05/1143813/bringing-predictive-analytics-to-the-agentic-ai-era/",
-          "publishedAt": "2026-10-05"
-        },
-        {
-          "title": "Google claims EmbeddingGemma 2 outperforms rival embedding models twice its size",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/google-claims-embeddinggemma-2-outperforms-rival-embedding-models-twice-its-size/",
-          "publishedAt": "2026-10-06"
-        },
-        {
-          "title": "Building a context-aware AI assistant on AgentCore and OpenClaw",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/building-a-context-aware-ai-assistant-on-agentcore-and-openclaw/",
-          "publishedAt": "2026-10-06"
-        },
-        {
-          "title": "Wikimedia confirms OpenAI's rogue AI agents edited wikis, tried to compromise tools, and hammered its infrastructure",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/wikimedia-confirms-openais-rogue-ai-agents-edited-wikis-tried-to-compromise-tools-and-hammered-its-infrastructure/",
-          "publishedAt": "2026-10-06"
-        },
-        {
-          "title": "Microsoft publishes Nobel economist's bearish AI forecast of just 1.5% GDP growth over a decade",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/microsoft-publishes-nobel-economists-bearish-ai-forecast-of-just-1-5-gdp-growth-over-a-decade/",
-          "publishedAt": "2026-10-06"
         }
       ]
     }
