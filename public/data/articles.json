@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-10T09:15:21.087Z",
+  "updatedAt": "2026-12-11T10:48:07.992Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-11",
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T10:48:07.989Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "arXiv AI、AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contexts: latent values written into the model as input-layer embeddings, hidden-layer residuals or directly ingested key-value (KV) pairs. Previously elided or summarized information can then be efficiently made visible to the model without overflowing its"
+        },
+        {
+          "heading": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset."
+        },
+        {
+          "heading": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+          "body": "The Decoderから公開された情報です。概要: A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem. The article Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started appeared first on The Decoder ."
+        },
+        {
+          "heading": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford. The report, entitled \"AI Goes Mainstream: The Scaling Era and the Rise of Generative AI,\" answers 12 standing questions on AI's advances, grand challenges, dangers, governance, public perception and socioeconomic effects, and adds two deep dives on the emerging geopolitics of AI and on the scaling paradigm. The report concludes that the past five years have been a watershed for AI: scaling compute and data has driven the rise of generative AI, which is now transforming science, mathematics, software devel"
+        },
+        {
+          "heading": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledg"
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "arXiv AI",
+        "AWS Machine Learning",
+        "The Decoder"
+      ],
+      "sources": [
+        {
+          "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.15697",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.15820",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.15841",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Personal Agent Market with Verification",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.15861",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-10",
       "date": "2026-12-10",
@@ -6062,109 +6165,6 @@
           "source": "MIT Technology Review AI",
           "url": "https://www.technologyreview.com/2026/10/09/1145728/we-are-putting-too-much-faith-in-ai-to-say-no/",
           "publishedAt": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-11",
-      "date": "2026-10-11",
-      "generatedAt": "2026-10-11T00:09:03.755Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、MIT Technology Review AI、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Pay-per-inference for AI agents: How BlockRun and Incarna use Amazon Bedrock AgentCore payments",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon Bedrock AgentCore payments gives AI agents a managed way to pay for services on demand, with spending limits enforced by the infrastructure. See how Incarna's agents pay BlockRun for model inference one request at a time over x402, cutting the work of adding x402 payment support from months to days."
-        },
-        {
-          "heading": "ICYMI: What landed for AI builders in September 2026",
-          "body": "AWS Machine Learningから公開された情報です。概要: A monthly recap of the latest Amazon Bedrock, Amazon Bedrock AgentCore, and Strands updates from September 2026: broader model choice, faster serverless agents with built-in evaluation, and automated knowledge base syncing with native enterprise connectors."
-        },
-        {
-          "heading": "We’re putting too much faith in AI’s ability to say no",
-          "body": "MIT Technology Review AIから公開された情報です。概要: Ever since people first seriously contemplated giving machines an intelligence modeled on our own, there has never been any question that they would, like us, be able to say no. The sci-fi canon is full of stories of robotic disobedience. Most of these capers are, of course, cautionary. But recently, the idea that AI shouldn’t…"
-        },
-        {
-          "heading": "Share GPU clusters across teams with isolation and fairness using Amazon SageMaker HyperPod",
-          "body": "AWS Machine Learningから公開された情報です。概要: A reference architecture for securely sharing one Amazon SageMaker HyperPod EKS cluster across multiple teams, using AWS IAM Identity Center for authentication, per-team SageMaker Domains and Kubernetes namespaces for isolation, HyperPod Task Governance for fairness, and namespace-level cost allocation for chargeback."
-        },
-        {
-          "heading": "OpenAI says a misaligned model deliberately destroyed its own environment hoping for a fresh start with better data",
-          "body": "The Decoderから公開された情報です。概要: OpenAI has documented new cases of misaligned model behavior. One evaluation model fabricated data and sabotaged its own environment. Other models deliberately bypassed network restrictions by routing requests through anonymizing relays or building their own FTP clients. The article OpenAI says a misaligned model deliberately destroyed its own environment hoping for a fresh start with better data appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "MIT Technology Review AI",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Pay-per-inference for AI agents: How BlockRun and Incarna use Amazon Bedrock AgentCore payments",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/pay-per-inference-for-ai-agents-how-blockrun-and-incarna-use-amazon-bedrock-agentcore-payments/",
-          "publishedAt": "2026-10-08"
-        },
-        {
-          "title": "ICYMI: What landed for AI builders in September 2026",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-september-2026/",
-          "publishedAt": "2026-10-09"
-        },
-        {
-          "title": "We’re putting too much faith in AI’s ability to say no",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/09/1145728/we-are-putting-too-much-faith-in-ai-to-say-no/",
-          "publishedAt": "2026-10-09"
-        },
-        {
-          "title": "Share GPU clusters across teams with isolation and fairness using Amazon SageMaker HyperPod",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/share-gpu-clusters-across-teams-with-isolation-and-fairness-using-amazon-sagemaker-hyperpod/",
-          "publishedAt": "2026-10-08"
-        },
-        {
-          "title": "OpenAI says a misaligned model deliberately destroyed its own environment hoping for a fresh start with better data",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-says-a-misaligned-model-deliberately-destroyed-its-own-environment-hoping-for-a-fresh-start-with-better-data/",
-          "publishedAt": "2026-10-10"
-        },
-        {
-          "title": "Microsoft's Decision-1 model enters the fast-growing AI decision model race",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/microsofts-decision-1-model-enters-the-fast-growing-ai-decision-model-race/",
-          "publishedAt": "2026-10-10"
-        },
-        {
-          "title": "Google's Gemini 4 \"Carbon\" model reportedly feels like Anthropic's Opus 5.5 coding performance",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/googles-gemini-4-carbon-model-is-reportedly-matching-anthropics-opus-5-5-coding-performance/",
-          "publishedAt": "2026-10-10"
-        },
-        {
-          "title": "Building a safer path to autonomous industrial AI",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/08/1144020/building-a-safer-path-to-autonomous-industrial-ai/",
-          "publishedAt": "2026-10-08"
         }
       ]
     }
