@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-11T10:48:07.992Z",
+  "updatedAt": "2026-12-12T10:54:05.425Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-12",
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T10:54:05.422Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset."
+        },
+        {
+          "heading": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "body": "AWS Machine Learningから公開された情報です。概要: Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent."
+        },
+        {
+          "heading": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "body": "The Decoderから公開された情報です。概要: Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretraining for its next flagship model. The article Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold appeared first on The Decoder ."
+        },
+        {
+          "heading": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+          "body": "AWS Machine Learningから公開された情報です。概要: Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them."
+        },
+        {
+          "heading": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+          "body": "AWS Machine Learningから公開された情報です。概要: Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "AWS Machine Learning",
+        "The Decoder"
+      ],
+      "sources": [
+        {
+          "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "Midjourney is back with a major V9 update to its AI image generator",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-11",
       "date": "2026-12-11",
@@ -6062,109 +6164,6 @@
           "source": "AWS Machine Learning",
           "url": "https://aws.amazon.com/blogs/machine-learning/accessing-openai-gpt-models-on-amazon-bedrock-with-global-cross-region-inference-in-thailand-malaysia-singapore-indonesia-and-taiwan/",
           "publishedAt": "2026-10-12"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-12",
-      "date": "2026-10-12",
-      "generatedAt": "2026-10-12T00:17:37.018Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "The Decoder、AWS Machine Learning、MIT Technology Review AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "AI agents overstate their results and remain far from autonomous research, study finds",
-          "body": "The Decoderから公開された情報です。概要: Epoch AI and Anthropic independently found the same thing: current AI models like GPT-5.6 Sol and Claude Fable 5 can run experiments but lack scientific self-criticism and genuine creative thinking. At best, Sol reached 15 percent of the human reference score, and even that came from methods researchers already knew. The models' biggest weakness is still their inability to critically question their own results. The article AI agents overstate their results and remain far from autonomous research, study finds appeared first on The Decoder ."
-        },
-        {
-          "heading": "Microsoft's Nadella bows to Trump's language diktat on \"Super Intelligence\" and uses it to attack OpenAI and Anthropic",
-          "body": "The Decoderから公開された情報です。概要: Microsoft CEO Satya Nadella now calls artificial intelligence \"super intelligence\" instead of artificial intelligence, falling in line with Trump's preferred language. In his latest blog post, he frames AI models as insider security threats, taking yet another shot at OpenAI and Anthropic. The real motive is business: Microsoft risks falling behind as AI labs turn their models into the primary computer interface. The article Microsoft's Nadella bows to Trump's language diktat on \"Super Intelligence\" and uses it to attack OpenAI and Anthropic appeared first on The Decoder ."
-        },
-        {
-          "heading": "Odyssey-3 is a new generative world model that you can try for free",
-          "body": "The Decoderから公開された情報です。概要: Odyssey is making its world model Odyssey-3 available as a public research preview. The 14-billion-parameter model generates interactive environments from text prompts in real time and can reportedly control robots, drones, and even GTA V. Odyssey claims top scores on physics benchmarks, though the methodology behind those results has limits. The article Odyssey-3 is a new generative world model that you can try for free appeared first on The Decoder ."
-        },
-        {
-          "heading": "Pay-per-inference for AI agents: How BlockRun and Incarna use Amazon Bedrock AgentCore payments",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon Bedrock AgentCore payments gives AI agents a managed way to pay for services on demand, with spending limits enforced by the infrastructure. See how Incarna's agents pay BlockRun for model inference one request at a time over x402, cutting the work of adding x402 payment support from months to days."
-        },
-        {
-          "heading": "AI agent teams waste massive tokens for barely measurable quality gains, research finds",
-          "body": "The Decoderから公開された情報です。概要: Teams of AI agents barely outperform solo agents but cost up to 5.1x more, according to Vals AI. Only one out of four tests with GPT-6 Sol and Claude Opus 5.5 showed a measurable gain. Anthropic's own data backs this up: beyond ten agents, quality plateaus while token costs keep climbing. The article AI agent teams waste massive tokens for barely measurable quality gains, research finds appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "The Decoder",
-        "AWS Machine Learning",
-        "MIT Technology Review AI"
-      ],
-      "sources": [
-        {
-          "title": "AI agents overstate their results and remain far from autonomous research, study finds",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-agents-overstate-their-results-and-remain-far-from-autonomous-research-study-finds/",
-          "publishedAt": "2026-10-11"
-        },
-        {
-          "title": "Microsoft's Nadella bows to Trump's language diktat on \"Super Intelligence\" and uses it to attack OpenAI and Anthropic",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/microsofts-nadella-bows-to-trumps-language-diktat-on-super-intelligence-and-uses-it-to-attack-openai-and-anthropic/",
-          "publishedAt": "2026-10-11"
-        },
-        {
-          "title": "Odyssey-3 is a new generative world model that you can try for free",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/odyssey-3-is-a-new-generative-world-model-that-you-can-try-for-free/",
-          "publishedAt": "2026-10-11"
-        },
-        {
-          "title": "Pay-per-inference for AI agents: How BlockRun and Incarna use Amazon Bedrock AgentCore payments",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/pay-per-inference-for-ai-agents-how-blockrun-and-incarna-use-amazon-bedrock-agentcore-payments/",
-          "publishedAt": "2026-10-08"
-        },
-        {
-          "title": "AI agent teams waste massive tokens for barely measurable quality gains, research finds",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-agent-teams-waste-massive-tokens-for-barely-measurable-quality-gains-research-finds/",
-          "publishedAt": "2026-10-11"
-        },
-        {
-          "title": "ICYMI: What landed for AI builders in September 2026",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-september-2026/",
-          "publishedAt": "2026-10-09"
-        },
-        {
-          "title": "Cheaper AI tokens are driving more demand, and that's Jensen Huang's best-case scenario",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/cheaper-ai-tokens-are-driving-more-demand-and-thats-jensen-huangs-best-case-scenario/",
-          "publishedAt": "2026-10-11"
-        },
-        {
-          "title": "We’re putting too much faith in AI’s ability to say no",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/09/1145728/we-are-putting-too-much-faith-in-ai-to-say-no/",
-          "publishedAt": "2026-10-09"
         }
       ]
     }
