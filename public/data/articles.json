@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-12T10:54:05.425Z",
+  "updatedAt": "2026-12-13T08:59:43.323Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-13",
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T08:59:43.320Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、AWS Machine Learningなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "body": "The Decoderから公開された情報です。概要: The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder ."
+        },
+        {
+          "heading": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset."
+        },
+        {
+          "heading": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+          "body": "The Decoderから公開された情報です。概要: The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder ."
+        },
+        {
+          "heading": "Real-world business test shows leading AI agents still cannot turn a profit",
+          "body": "The Decoderから公開された情報です。概要: Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder ."
+        },
+        {
+          "heading": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "body": "AWS Machine Learningから公開された情報です。概要: Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "AWS Machine Learning"
+      ],
+      "sources": [
+        {
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+          "publishedAt": "2026-12-12"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-12",
       "date": "2026-12-12",
@@ -6061,109 +6163,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.12593",
           "publishedAt": "2026-10-13"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-13",
-      "date": "2026-10-13",
-      "generatedAt": "2026-10-13T02:28:15.542Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、arXiv AI、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Run multi-node inference workloads using Ray LLM Deep Learning Containers",
-          "body": "AWS Machine Learningから公開された情報です。概要: Learn how to deploy one large language model across two GPU nodes on Amazon EKS using the multi-node Ray LLM Deep Learning Containers, with separate prefill and decode nodes behind one OpenAI-compatible endpoint. The pre-built container ships the full inference stack, so you configure the deployment instead of assembling it."
-        },
-        {
-          "heading": "Deploy decision models with llama.cpp on Amazon SageMaker AI",
-          "body": "AWS Machine Learningから公開された情報です。概要: Learn how to deploy decision models with llama.cpp on Amazon SageMaker AI. This technical how-to serves OpenAI-compatible chat completions with the AWS Deep Learning Container for llama.cpp, then extends the runtime with SemIf to return probabilities over declared options on CPU or GPU."
-        },
-        {
-          "heading": "Faithfulness Without Anchors: A Position Paper on the Structural Misalignments of Explainable AI Faithfulness Metrics for Feature Importance",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.12493v1 Announce Type: new Abstract: Explainable Artificial Intelligence (XAI) tools have often been presented as methods to increase trust in machine learning models by making aspects of their algorithms more human-understandable. However, evidence accumulated over the last decade points to an overall failure of this objective, instead promoting overreliance on incorrect predictions, which can subsequently lead to algorithmic aversion. Rather, XAI appears to function primarily as a debugging tool, useful for obtaining anecdotal insights into, for example, features learned by the model. One of the main issues underlying this limitation is that XAI methods often oversimplify the inner workings of the model, resulting in misalignment between the explanation and the model itself - a behavior referred to as unfaithfulness or infidelity. Faithfulness can be interpreted as the degre"
-        },
-        {
-          "heading": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.12596v1 Announce Type: new Abstract: Agentic large language models now tackle complex tasks, yet strategic reasoning over long horizons is under-studied: most agentic benchmarks are short and episodic, and performance on long tasks is hard to dissect into stored knowledge, reasoning and luck. We introduce SpireBench, in which models play the complete commercial deck-builder Slay the Spire (StS), where early decisions decide long-term success. Across 20 large language models (LLMs) at the game's highest difficulty, frontier models beat heuristic baselines and match the average human player but remain far behind experts. This gap widens as the run lengthens: the strongest models win the first act as often as experts, then fall behind. What separates strong models from weak is how well they play each fight; all of them misjudge risk over a run, preserving health rather than spend"
-        },
-        {
-          "heading": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.12655v1 Announce Type: new Abstract: LLM agents can execute increasingly complex tasks, but effective assistance also requires aligning their actions with goals and constraints that users may leave unstated. We study this problem as interactive intent alignment through clarification. Yet clarification is useful only when the agent can turn the answer into better decisions. As training changes how the agent handles incomplete information and uses additional answers, the same clarification can become more or less useful. We introduce CLEAT (CLarification through valuE-guided Agent co-Training), a framework that co-trains a clarification-value controller and the task policy from shared interaction outcomes. We formulate residual query value to measure the task utility gained by asking rather than proceeding under the current policy, and estimate it through paired rollouts from th"
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "arXiv AI",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Run multi-node inference workloads using Ray LLM Deep Learning Containers",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/run-multi-node-inference-workloads-using-ray-llm-deep-learning-containers/",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "Deploy decision models with llama.cpp on Amazon SageMaker AI",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-decision-models-with-llama-cpp-on-amazon-sagemaker-ai/",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "Faithfulness Without Anchors: A Position Paper on the Structural Misalignments of Explainable AI Faithfulness Metrics for Feature Importance",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12493",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12596",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12655",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "Meta's new frontier model Muse Wonder Full breaks into the AI top tier",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/metas-new-frontier-model-muse-wonder-full-breaks-into-the-ai-top-tier/",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "Sakana AI's self-improving model gets better at solving and judging, but can't catch its own blind spots",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/sakana-ais-self-improving-model-gets-better-at-solving-and-judging-but-cant-catch-its-own-blind-spots/",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "Accessing OpenAI GPT models on Amazon Bedrock with global cross-Region inference in Thailand, Malaysia, Singapore, Indonesia, and Taiwan",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/accessing-openai-gpt-models-on-amazon-bedrock-with-global-cross-region-inference-in-thailand-malaysia-singapore-indonesia-and-taiwan/",
-          "publishedAt": "2026-10-12"
         }
       ]
     }
