@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-13T08:59:43.323Z",
+  "updatedAt": "2026-12-14T09:24:13.798Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-14",
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-14T09:24:13.790Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "arXiv AI、The Decoder、AWS Machine Learningなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "LLMs as Automated Trading Strategy Generators",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop. We instantiate this framework in ATSG (Algorithmic Trading Strategy Generator). Given an asset ticker, ATSG produces a natural-language strategy, correspo"
+        },
+        {
+          "heading": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of validity against the specific null hypothesis, design matrix, and assumption class set by the scientist, who withholds the data. An important aspect of the design of the protocol is to confront major tensions and statistical paradoxes which are pertinent "
+        },
+        {
+          "heading": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen "
+        },
+        {
+          "heading": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for characterizing the reasoning information spectrum of MLLMs. At each reasoning step, we decompose multimodal information into redundant, unique, and synergistic components, enabling a quantitative assessment of the faithfulness between explicit reasoning and actual information dependence. This yields an architecture-agnostic, step-wise analysis of multimodal information dynamics. Our framework investigate"
+        },
+        {
+          "heading": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving audiovisual memory with a unified omnimodal model. Progressive construction propagates scene and entity context across clips to build Episodic Memory, explicitly preserving visual events, speaker associations, utterance-aligned paralinguistic attributes, environmental sounds, and music. Retrospective auditing uses later evidence to revise earlier identity assignments and update affected records, w"
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "arXiv AI",
+        "The Decoder",
+        "AWS Machine Learning"
+      ],
+      "sources": [
+        {
+          "title": "LLMs as Automated Trading Strategy Generators",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.17405",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.17446",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.17451",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.17452",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.17453",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "publishedAt": "2026-12-13"
+        },
+        {
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-13",
       "date": "2026-12-13",
@@ -6060,109 +6163,6 @@
           "source": "AWS Machine Learning",
           "url": "https://aws.amazon.com/blogs/machine-learning/deploy-and-evaluate-models-with-amazon-sagemaker-jumpstart/",
           "publishedAt": "2026-10-14"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-14",
-      "date": "2026-10-14",
-      "generatedAt": "2026-10-14T00:11:44.340Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "arXiv AI、AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Faithfulness Without Anchors: A Position Paper on the Structural Misalignments of Explainable AI Faithfulness Metrics for Feature Importance",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.12493v1 Announce Type: new Abstract: Explainable Artificial Intelligence (XAI) tools have often been presented as methods to increase trust in machine learning models by making aspects of their algorithms more human-understandable. However, evidence accumulated over the last decade points to an overall failure of this objective, instead promoting overreliance on incorrect predictions, which can subsequently lead to algorithmic aversion. Rather, XAI appears to function primarily as a debugging tool, useful for obtaining anecdotal insights into, for example, features learned by the model. One of the main issues underlying this limitation is that XAI methods often oversimplify the inner workings of the model, resulting in misalignment between the explanation and the model itself - a behavior referred to as unfaithfulness or infidelity. Faithfulness can be interpreted as the degre"
-        },
-        {
-          "heading": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.12596v1 Announce Type: new Abstract: Agentic large language models now tackle complex tasks, yet strategic reasoning over long horizons is under-studied: most agentic benchmarks are short and episodic, and performance on long tasks is hard to dissect into stored knowledge, reasoning and luck. We introduce SpireBench, in which models play the complete commercial deck-builder Slay the Spire (StS), where early decisions decide long-term success. Across 20 large language models (LLMs) at the game's highest difficulty, frontier models beat heuristic baselines and match the average human player but remain far behind experts. This gap widens as the run lengthens: the strongest models win the first act as often as experts, then fall behind. What separates strong models from weak is how well they play each fight; all of them misjudge risk over a run, preserving health rather than spend"
-        },
-        {
-          "heading": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.12655v1 Announce Type: new Abstract: LLM agents can execute increasingly complex tasks, but effective assistance also requires aligning their actions with goals and constraints that users may leave unstated. We study this problem as interactive intent alignment through clarification. Yet clarification is useful only when the agent can turn the answer into better decisions. As training changes how the agent handles incomplete information and uses additional answers, the same clarification can become more or less useful. We introduce CLEAT (CLarification through valuE-guided Agent co-Training), a framework that co-trains a clarification-value controller and the task policy from shared interaction outcomes. We formulate residual query value to measure the task utility gained by asking rather than proceeding under the current policy, and estimate it through paired rollouts from th"
-        },
-        {
-          "heading": "Deploy decision models with llama.cpp on Amazon SageMaker AI",
-          "body": "AWS Machine Learningから公開された情報です。概要: Learn how to deploy decision models with llama.cpp on Amazon SageMaker AI. This technical how-to serves OpenAI-compatible chat completions with the AWS Deep Learning Container for llama.cpp, then extends the runtime with SemIf to return probabilities over declared options on CPU or GPU."
-        },
-        {
-          "heading": "Mixture-of-Experts kernel engineering on Amazon SageMaker AI",
-          "body": "AWS Machine Learningから公開された情報です。概要: AWS engineers share kernel optimizations for fused Mixture-of-Experts (MoE) models on Amazon SageMaker AI: Swap-AB for WGMMA utilization, Triton backend routing for FP8 quantization, and eliminating Triton JIT recompilation. Together they deliver up to 10% higher throughput and up to 9% faster Time to First Token on H200 GPUs."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "arXiv AI",
-        "AWS Machine Learning",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Faithfulness Without Anchors: A Position Paper on the Structural Misalignments of Explainable AI Faithfulness Metrics for Feature Importance",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12493",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12596",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12655",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "Deploy decision models with llama.cpp on Amazon SageMaker AI",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-decision-models-with-llama-cpp-on-amazon-sagemaker-ai/",
-          "publishedAt": "2026-10-12"
-        },
-        {
-          "title": "Mixture-of-Experts kernel engineering on Amazon SageMaker AI",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/mixture-of-experts-kernel-engineering-on-amazon-sagemaker-ai/",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "Anthropic study warns that small AI models could soon replicate across everyday devices",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-study-warns-that-small-ai-models-could-soon-replicate-across-everyday-devices/",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "EliteTable: Self-Improving Program Search for Executable Control Policies",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12536",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "Know What You Don't Know: Agentic Data Synthesis by Evolving Generation Space for Closed-Loop Learning",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.12593",
-          "publishedAt": "2026-10-13"
         }
       ]
     }
