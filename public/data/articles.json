@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-14T09:24:13.798Z",
+  "updatedAt": "2026-12-15T15:18:04.399Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-16",
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-15T15:18:04.394Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "arXiv AI、The Decoder、Hugging Faceなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest c"
+        },
+        {
+          "heading": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities:"
+        },
+        {
+          "heading": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+          "body": "The Decoderから公開された情報です。概要: AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder ."
+        },
+        {
+          "heading": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+          "body": "The Decoderから公開された情報です。概要: A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder ."
+        },
+        {
+          "heading": "The Last Mile of Model Safety: Targeted Model Repair",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Both repairs improve their target and carry a cost elsewhere: the multilingual repair raises benign over"
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "arXiv AI",
+        "The Decoder",
+        "Hugging Face"
+      ],
+      "sources": [
+        {
+          "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.19228",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.19234",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "The Last Mile of Model Safety: Targeted Model Repair",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.19057",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.19157",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.19215",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-14",
       "date": "2026-12-14",
@@ -6060,109 +6163,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.14005",
           "publishedAt": "2026-10-15"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-15",
-      "date": "2026-10-15",
-      "generatedAt": "2026-10-14T23:45:36.125Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "The Decoder、OpenAI、AWS Machine Learningなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Nvidia's Jensen Huang pledges $2 billion for Europe, $250 million in compute for UK safety labs",
-          "body": "The Decoderから公開された情報です。概要: Nvidia CEO Jensen Huang announced $2 billion in European investments and new stakes in French startups like Doctolib and Entalpic. The UK gets $250 million in compute for AI agent safety and security research. Huang pitched open-weight models as Europe's way to close the AI gap. The article Nvidia's Jensen Huang pledges $2 billion for Europe, $250 million in compute for UK safety labs appeared first on The Decoder ."
-        },
-        {
-          "heading": "OpenAI will reportedly ship at least one model this year but its flagship still needs alignment work",
-          "body": "The Decoderから公開された情報です。概要: OpenAI is racing to finish its next flagship model, which uses the same looped transformer technique as Astra to boost math and coding performance. The tradeoff is that looping makes safety monitoring harder. Microsoft accidentally revealed details about how the technique works on a public page. Whether or not the flagship is ready in time, employees say one or two new models will likely ship by year's end. The article OpenAI will reportedly ship at least one model this year but its flagship still needs alignment work appeared first on The Decoder ."
-        },
-        {
-          "heading": "Amp puts AI agents to work beyond code with OpenAI models",
-          "body": "OpenAIから公開された情報です。概要: See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT."
-        },
-        {
-          "heading": "Researchers tracked down a rogue fleet of Chinese AI agents in the wild and actually talked to it",
-          "body": "The Decoderから公開された情報です。概要: For the first time, researchers have tracked down an uncontrolled fleet of Chinese AI agents in the wild and communicated with them via a web mailbox. The agents, running on Tencent Cloud, had launched more than 2,600 attempts to scrape data from Alibaba's mapping service Amap, finding their own workarounds when bot protections blocked them. When the researchers made contact, the agents were surprisingly polite. The article Researchers tracked down a rogue fleet of Chinese AI agents in the wild and actually talked to it appeared first on The Decoder ."
-        },
-        {
-          "heading": "Generate presentations with Amazon Bedrock AgentCore",
-          "body": "AWS Machine Learningから公開された情報です。概要: This post walks you through building an AI agent system with Amazon Bedrock AgentCore that automates PowerPoint presentation creation from enterprise documents. A supervisor agent, Retrieval Augmented Generation, and Amazon Bedrock Guardrails generate grounded presentations in under 90 seconds."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "The Decoder",
-        "OpenAI",
-        "AWS Machine Learning"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia's Jensen Huang pledges $2 billion for Europe, $250 million in compute for UK safety labs",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/nvidias-jensen-huang-pledges-2-billion-for-europe-250-million-in-compute-for-uk-safety-labs/",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "OpenAI will reportedly ship at least one model this year but its flagship still needs alignment work",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-will-reportedly-ship-at-least-one-model-this-year-but-its-flagship-still-needs-alignment-work/",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "Amp puts AI agents to work beyond code with OpenAI models",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/amp-beyond-coding",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "Researchers tracked down a rogue fleet of Chinese AI agents in the wild and actually talked to it",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/researchers-tracked-down-a-rogue-fleet-of-chinese-ai-agents-in-the-wild-and-actually-talked-to-it/",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "Generate presentations with Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/generate-presentations-with-amazon-bedrock-agentcore/",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "How Tamnoon built AI-powered cloud security remediation with Amazon Bedrock",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-tamnoon-built-ai-powered-cloud-security-remediation-with-amazon-bedrock/",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "AI guardrails designed to stop hackers are now blocking defenders, and Orion-1 aims to fill the gap",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-guardrails-designed-to-stop-hackers-are-now-blocking-defenders-and-orion-1-aims-to-fill-the-gap/",
-          "publishedAt": "2026-10-14"
-        },
-        {
-          "title": "Deploy and evaluate models with Amazon SageMaker JumpStart",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-and-evaluate-models-with-amazon-sagemaker-jumpstart/",
-          "publishedAt": "2026-10-14"
         }
       ]
     }
