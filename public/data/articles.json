@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-15T15:18:04.399Z",
+  "updatedAt": "2026-12-16T09:26:45.256Z",
   "articles": [
     {
       "id": "ai-news-2026-12-16",
       "date": "2026-12-16",
-      "generatedAt": "2026-12-15T15:18:04.394Z",
+      "generatedAt": "2026-12-16T09:26:45.253Z",
       "title": "今日のAIニュース総覧",
-      "dek": "arXiv AI、The Decoder、Hugging Faceなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "dek": "AWS Machine Learning、The Decoder、Hugging Faceなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
       "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
       "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
       "details": [
         {
-          "heading": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest c"
+          "heading": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "body": "AWS Machine Learningから公開された情報です。概要: Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs."
         },
         {
-          "heading": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities:"
+          "heading": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+          "body": "The Decoderから公開された情報です。概要: Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months. The article Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs appeared first on The Decoder ."
         },
         {
-          "heading": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-          "body": "The Decoderから公開された情報です。概要: AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder ."
+          "heading": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "body": "AWS Machine Learningから公開された情報です。概要: Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players."
         },
         {
-          "heading": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-          "body": "The Decoderから公開された情報です。概要: A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder ."
+          "heading": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+          "body": "The Decoderから公開された情報です。概要: Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder ."
         },
         {
-          "heading": "The Last Mile of Model Safety: Targeted Model Repair",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Both repairs improve their target and carry a cost elsewhere: the multilingual repair raises benign over"
+          "heading": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+          "body": "The Decoderから公開された情報です。概要: The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to them. The article Companies are using more AI, but the leaders are pulling further ahead, OpenAI says appeared first on The Decoder ."
         }
       ],
       "watchPoints": [
@@ -49,57 +49,57 @@
       "tags": [
         "AIニュース",
         "日次ダイジェスト",
-        "arXiv AI",
+        "AWS Machine Learning",
         "The Decoder",
         "Hugging Face"
       ],
       "sources": [
         {
-          "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19228",
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
           "publishedAt": "2026-12-15"
         },
         {
-          "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19234",
-          "publishedAt": "2026-12-15"
-        },
-        {
-          "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+          "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+          "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
           "publishedAt": "2026-12-15"
         },
         {
-          "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+          "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+          "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
           "publishedAt": "2026-12-15"
         },
         {
-          "title": "The Last Mile of Model Safety: Targeted Model Repair",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19057",
+          "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
           "publishedAt": "2026-12-15"
         },
         {
-          "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19157",
+          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
           "publishedAt": "2026-12-15"
         },
         {
-          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19215",
+          "title": "Deepseek's newest model beat rivals on hacking performance and price",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
           "publishedAt": "2026-12-15"
         },
         {
-          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
           "publishedAt": "2026-12-15"
         }
       ]
