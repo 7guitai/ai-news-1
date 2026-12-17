@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-16T09:26:45.256Z",
+  "updatedAt": "2026-12-17T01:43:26.407Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-17",
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T01:43:26.404Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "MIT Technology Review AI、arXiv AI、AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Making data security an advantage in the AI era",
+          "body": "MIT Technology Review AIから公開された情報です。概要: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…"
+        },
+        {
+          "heading": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagati"
+        },
+        {
+          "heading": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner---even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4\\%, yet its improved text score of 86.7\\% ranks last among the five models;"
+        },
+        {
+          "heading": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream symbolic reasoning. To overcome this challenge, we propose Proof-Obligation-Guided Bridging (POGB). During autoformalization, POGB maintains a grounding table that records the NL semantic grounding for each formal element. When the solver encounters an unresolved proof obligation, POGB identifies c"
+        },
+        {
+          "heading": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resources add an important dimension to method selection and configuration, in particular when many problems must be solved in a limited amount of time using shared resources. To address this challenge, we introduce OPTAgent, an agentic policy-synthesis framework that leverages LLMs to construct method selection and configuration policies from a toolbox of optimization solvers. During offline discovery, "
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "MIT Technology Review AI",
+        "arXiv AI",
+        "AWS Machine Learning"
+      ],
+      "sources": [
+        {
+          "title": "Making data security an advantage in the AI era",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.22966",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.22981",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.22994",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.23020",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-16",
       "date": "2026-12-16",
@@ -6060,109 +6163,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.20679",
           "publishedAt": "2026-10-16"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-16",
-      "date": "2026-10-16",
-      "generatedAt": "2026-10-15T23:34:30.750Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "arXiv AI、The Decoder、AWS Machine Learningなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "ClawLoop: Self-Improving Agents via Harness-Native Training Loop",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.14118v1 Announce Type: new Abstract: The rapid advancement of Large Language Models (LLMs) has driven their deployment toward general-purpose harness environments, where LLM-based agents operate in sandbox workspaces and interact directly with file systems and shells. While numerous post-training pipelines exist for tool-use agents, their counterparts for harness-based agents remain scarce and are predominantly one-shot and teacher-dependent: a stronger external model synthesizes tasks and collects trajectories, the target agent is trained once, and evaluation results are consumed by human researchers rather than fed back into the loop. Such pipelines are inherently bounded by the capability of the external model and the scope of human prior, leaving no room for self-improvement. To address these limitations, we propose ClawLoop, a framework that enables self-improving without"
-        },
-        {
-          "heading": "Google wants Gemini 4 Argon to be the only AI model robots need",
-          "body": "The Decoderから公開された情報です。概要: Google's Gemini 4 Argon controls robots, generates simulations from photos or sketches, and evaluates training videos. On Google's own ERQA benchmark, it scores 87 percent. But the published example prompts show that the demos still need a lot of human guidance. The article Google wants Gemini 4 Argon to be the only AI model robots need appeared first on The Decoder ."
-        },
-        {
-          "heading": "Correction Training for Diffusion Models",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.14136v2 Announce Type: new Abstract: Iterative sampling in diffusion models can lead to error accumulation due to exposure bias. The denoiser is trained on real images interpolated with noise, but at inference its inputs are constructed from its own imperfect predictions from the earlier steps, something it has never seen at training time. This might be one reason diffusion models often struggle without additional help, such as CFG. We introduce a correction step for diffusion models which attempts to reduce this training-inference gap. The corrector takes the base model's prediction as input and is trained against the same ground-truth target. This makes correction an explicit learning task, with training inputs provided by the base model. During sampling, at each denoising step, we iteratively refine the denoiser's clean-sample prediction. This allows us to correct predictio"
-        },
-        {
-          "heading": "Unconstrained CTI-REALM with Open-Weights",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.14180v1 Announce Type: new Abstract: Organisations that want language-model agents for security work face a choice between open-weight models, which they can run and audit themselves, and far more expensive closed frontier models. We study that choice on CTI-REALM (arXiv:2603.13517), a benchmark in which an agent turns a threat-intelligence report into a working detection by querying a live telemetry store. We evaluate twenty-six models, nineteen open-weight and seven closed, under a common harness, scorer and panel of LLM judges. Our main finding is that an open-weight model can match the strongest closed models at less than a tenth of their cost, provided it is given enough turns. The benchmark's published limit on agent messages is a confound: a task that exhausts the limit scores zero on every checkpoint, including those it had already passed, so results at that limit part"
-        },
-        {
-          "heading": "Visualizing the World Model in an Agent's Value Function",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.14186v1 Announce Type: new Abstract: Could model-free reinforcement learning algorithms actually be learning a model of the environment? In this work, we apply counterfactual interventions which hold everything about a state fixed, besides a targeted change, to explore if the value function of a Proximal Policy Optimization agent forms a world model of the Crafter environment. Despite only being trained to optimize reward, we discover that the value function learns concepts such as the rules governing when a diamond is collectible, water and food having an impact on health, heuristics regarding inventory, and more. Finally, we discuss the safety implications of our visualizations and some shortcomings of current reinforcement learning agents that will prevent us from building truly advanced machine intelligence."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "arXiv AI",
-        "The Decoder",
-        "AWS Machine Learning"
-      ],
-      "sources": [
-        {
-          "title": "ClawLoop: Self-Improving Agents via Harness-Native Training Loop",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.14118",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Google wants Gemini 4 Argon to be the only AI model robots need",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/google-wants-gemini-4-argon-to-be-the-only-ai-model-robots-need/",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Correction Training for Diffusion Models",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.14136",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Unconstrained CTI-REALM with Open-Weights",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.14180",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Visualizing the World Model in an Agent's Value Function",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.14186",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Meta’s Muse Spark Open now available in Amazon SageMaker JumpStart",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/metas-muse-spark-open-now-available-in-amazon-sagemaker-jumpstart/",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Nvidia's Nemotron 3.5 Super VL is an open model built to run enterprise AI agents nonstop",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/nvidias-nemotron-3-5-super-vl-is-an-open-model-built-to-run-enterprise-ai-agents-nonstop/",
-          "publishedAt": "2026-10-15"
-        },
-        {
-          "title": "Artificiality's First Exam: An LLM-Referenced C-test for Supraintelligence",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.14005",
-          "publishedAt": "2026-10-15"
         }
       ]
     }
