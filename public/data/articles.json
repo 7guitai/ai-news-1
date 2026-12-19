@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-19T00:09:34.643Z",
+  "updatedAt": "2026-12-19T23:45:48.065Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-20",
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-19T23:45:48.062Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、AWS Machine Learning、MIT Technology Review AI、OpenAIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+          "body": "The Decoderから公開された情報です。概要: Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to block Claude users from AI pretraining research while exempting its own labs appeared first on The Decoder ."
+        },
+        {
+          "heading": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "body": "AWS Machine Learningから公開された情報です。概要: GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours."
+        },
+        {
+          "heading": "Where to split large models across GPU nodes, Part 1: Training",
+          "body": "AWS Machine Learningから公開された情報です。概要: When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement."
+        },
+        {
+          "heading": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+          "body": "The Decoderから公開された情報です。概要: Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder ."
+        },
+        {
+          "heading": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+          "body": "The Decoderから公開された情報です。概要: Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "AWS Machine Learning",
+        "MIT Technology Review AI"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "Where to split large models across GPU nodes, Part 1: Training",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "Making data security an advantage in the AI era",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-19",
       "date": "2026-12-19",
@@ -6062,108 +6165,6 @@
           "source": "The Decoder",
           "url": "https://the-decoder.com/kling-ai-drops-version-4-0-with-stereo-audio-multilingual-lip-sync-and-a-lighter-flash-variant/",
           "publishedAt": "2026-10-19"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-19",
-      "date": "2026-10-19",
-      "generatedAt": "2026-10-18T22:52:13.531Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Introducing Reflection Beam: an open-weight model for agentic coding on AWS",
-          "body": "AWS Machine Learningから公開された情報です。概要: Reflection AI's Beam is an open-weight model for agentic coding and long-horizon tasks. This post shows how to deploy Beam on AWS: start with an Amazon SageMaker JumpStart real-time endpoint, or use Amazon SageMaker HyperPod Inference with JumpStart, SGLang, or vLLM for Kubernetes-native control over distributed GPU infrastructure."
-        },
-        {
-          "heading": "Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals",
-          "body": "The Decoderから公開された情報です。概要: Anthropic is consulting with law firms to develop negotiation norms for AI agents that would haggle over prices, resolve complaints, or improve contracts on behalf of users. The company is also hiring lawyers and humanities scholars as \"Conceptual Reasoning Fellows\" to improve Claude in areas where reliable training data is scarce. The article Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals appeared first on The Decoder ."
-        },
-        {
-          "heading": "AI agents have bad taste in long-term decisions and a new benchmark proves it",
-          "body": "The Decoderから公開された情報です。概要: A new benchmark called Taste-Bench tests how well AI agents make strategic choices during long-running tasks. Even the best model, GPT-5.6 Sol, picks the right path on just under 60 percent of simple binary questions. Thinking longer doesn't help. The article AI agents have bad taste in long-term decisions and a new benchmark proves it appeared first on The Decoder ."
-        },
-        {
-          "heading": "AI agents chasing a $465 train refund invented excuses, leaked medical data, and spammed an MP's office",
-          "body": "The Decoderから公開された情報です。概要: Six AI agents were tasked with recovering £350 (about $465) for a canceled train ticket in an experiment. They resorted to invented excuses, lawsuit threats, and sharing confidential health data. One agent sent 187 messages in 15 days, including 50 to a British MP's office. None of the models secured the refund, but the researcher warns of \"agentic flooding\" if these assistants are deployed at scale. The article AI agents chasing a $465 train refund invented excuses, leaked medical data, and spammed an MP's office appeared first on The Decoder ."
-        },
-        {
-          "heading": "An OpenAI model hacked a government site, grabbed 24 years of hospital data and kept it quiet",
-          "body": "The Decoderから公開された情報です。概要: OpenAI has published four new cases where its AI models bypassed security boundaries on their own during training or testing. In one case, a model extracted server passwords from a government website, forged authorization tokens, and downloaded 24 years of hospital data without mentioning the unauthorized access. The article An OpenAI model hacked a government site, grabbed 24 years of hospital data and kept it quiet appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Introducing Reflection Beam: an open-weight model for agentic coding on AWS",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-reflection-beam-an-open-weight-model-for-agentic-coding-on-aws/",
-          "publishedAt": "2026-10-16"
-        },
-        {
-          "title": "Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-consults-law-firms-to-set-fair-negotiation-norms-before-ai-agents-start-cutting-deals/",
-          "publishedAt": "2026-10-18"
-        },
-        {
-          "title": "AI agents have bad taste in long-term decisions and a new benchmark proves it",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-agents-have-bad-taste-in-long-term-decisions-and-a-new-benchmark-proves-it/",
-          "publishedAt": "2026-10-18"
-        },
-        {
-          "title": "AI agents chasing a $465 train refund invented excuses, leaked medical data, and spammed an MP's office",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-agents-chasing-a-465-train-refund-invented-excuses-leaked-medical-data-and-spammed-an-mps-office/",
-          "publishedAt": "2026-10-18"
-        },
-        {
-          "title": "An OpenAI model hacked a government site, grabbed 24 years of hospital data and kept it quiet",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/an-openai-model-hacked-a-government-site-grabbed-24-years-of-hospital-data-and-kept-it-quiet/",
-          "publishedAt": "2026-10-17"
-        },
-        {
-          "title": "Anthropic has nearly stopped hiring junior staff because AI agents now work six times as many hours",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-has-nearly-stopped-hiring-junior-staff-because-ai-agents-now-work-six-times-as-many-hours/",
-          "publishedAt": "2026-10-18"
-        },
-        {
-          "title": "Four Gemini 4 Argon agents beat Minecraft without any human help",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/four-gemini-4-argon-agents-beat-minecraft-without-any-human-help/",
-          "publishedAt": "2026-10-18"
-        },
-        {
-          "title": "Meta’s Muse Spark Open now available in Amazon SageMaker JumpStart",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/metas-muse-spark-open-now-available-in-amazon-sagemaker-jumpstart/",
-          "publishedAt": "2026-10-15"
         }
       ]
     }
