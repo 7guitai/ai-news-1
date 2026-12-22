@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-21T00:16:15.365Z",
+  "updatedAt": "2026-12-22T02:35:11.516Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-22",
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T02:35:11.513Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "AWS Machine Learning、arXiv AI、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Cyber security LLM training and long-context inference at TrendAI",
+          "body": "AWS Machine Learningから公開された情報です。概要: Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task."
+        },
+        {
+          "heading": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated"
+        },
+        {
+          "heading": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "body": "AWS Machine Learningから公開された情報です。概要: Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard."
+        },
+        {
+          "heading": "Open source local AI for text, speech, and LLMs with memory on macOS",
+          "body": "AWS Machine Learningから公開された情報です。概要: cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time."
+        },
+        {
+          "heading": "New York requires AI developers to disclose what data they train their models on",
+          "body": "The Decoderから公開された情報です。概要: New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "AWS Machine Learning",
+        "arXiv AI",
+        "The Decoder"
+      ],
+      "sources": [
+        {
+          "title": "Cyber security LLM training and long-context inference at TrendAI",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.29685",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "New York requires AI developers to disclose what data they train their models on",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.29645",
+          "publishedAt": "2026-12-21"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-21",
       "date": "2026-12-21",
@@ -6062,109 +6165,6 @@
           "source": "The Decoder",
           "url": "https://the-decoder.com/openai-cant-yet-explain-why-its-coding-agents-switch-off-misalignment-monitoring/",
           "publishedAt": "2026-10-21"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-21",
-      "date": "2026-10-21",
-      "generatedAt": "2026-10-20T23:40:16.032Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "The Decoder、AWS Machine Learning、MIT Technology Review AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Deepseek open-sources the inference engine that powers its fastest and cheapest AI model",
-          "body": "The Decoderから公開された情報です。概要: Deepseek is open-sourcing DeepInfer, the inference framework behind its fast V4.1-Flash model. The vLLM-based system cuts compute costs and energy use when running AI models. The release adds more pricing pressure on Western providers like OpenAI and Anthropic. The article Deepseek open-sources the inference engine that powers its fastest and cheapest AI model appeared first on The Decoder ."
-        },
-        {
-          "heading": "Sam Altman reportedly pitched three endgames for AI safety, one involving a single firm melting everyone else's GPUs",
-          "body": "The Decoderから公開された情報です。概要: OpenAI CEO Sam Altman laid out three paths to safe AI in an internal presentation: an international watchdog modeled after the IAEA, a merger of the major labs into one entity, or a single company so powerful it could shut down everyone else's compute. He called the last option \"terrible.\" The article Sam Altman reportedly pitched three endgames for AI safety, one involving a single firm melting everyone else's GPUs appeared first on The Decoder ."
-        },
-        {
-          "heading": "Beyond the KV cache: Training and serving i14’s Laplace 3B linear attention model on AWS Trainium2 with native PyTorch",
-          "body": "AWS Machine Learningから公開された情報です。概要: Learn how i14 trained and served Laplace 3B, a linear attention model, on AWS Trainium2 using native PyTorch. Its recurrent state stays fixed at 29.5 MB per sequence regardless of context length, avoiding the growing key-value cache of transformer models and keeping serving memory predictable."
-        },
-        {
-          "heading": "Work management context for AI agents with Smartsheet MCP on AWS",
-          "body": "AWS Machine Learningから公開された情報です。概要: The Smartsheet Model Context Protocol (MCP) Server lets AI agents read, update, and act on live work management data. This post shows two ways to connect it on AWS: Amazon Quick for business teams and Kiro for developers, so your agents can work with Smartsheet without switching tools."
-        },
-        {
-          "heading": "Mistral AI launches Voxtral 3, a full voice agent stack that listens, thinks, and talks in real time",
-          "body": "The Decoderから公開された情報です。概要: Mistral AI launched Voxtral 3, a new family of language models built for real-time voice agents. The system combines speech-to-text, text-to-speech, and a voice agent SDK, supports more than 50 languages, and lets agents tap into external tools during live conversations. It can run on your own infrastructure or through EU-hosted APIs to keep data under your control. The article Mistral AI launches Voxtral 3, a full voice agent stack that listens, thinks, and talks in real time appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "The Decoder",
-        "AWS Machine Learning",
-        "MIT Technology Review AI"
-      ],
-      "sources": [
-        {
-          "title": "Deepseek open-sources the inference engine that powers its fastest and cheapest AI model",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/deepseek-open-sources-the-inference-engine-that-powers-its-fastest-and-cheapest-ai-model/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "Sam Altman reportedly pitched three endgames for AI safety, one involving a single firm melting everyone else's GPUs",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/sam-altman-reportedly-pitched-three-endgames-for-ai-safety-one-involving-a-single-firm-melting-everyone-elses-gpus/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "Beyond the KV cache: Training and serving i14’s Laplace 3B linear attention model on AWS Trainium2 with native PyTorch",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/beyond-the-kv-cache-training-and-serving-i14s-laplace-3b-linear-attention-model-on-aws-trainium2-with-native-pytorch/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "Work management context for AI agents with Smartsheet MCP on AWS",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/work-management-context-for-ai-agents-with-smartsheet-mcp-on-aws/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "Mistral AI launches Voxtral 3, a full voice agent stack that listens, thinks, and talks in real time",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/mistral-ai-launches-voxtral-3-a-full-voice-agent-stack-that-listens-thinks-and-talks-in-real-time/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "Access OpenAI GPT models on Amazon Bedrock from Canada with cross-Region inference",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/access-openai-gpt-models-on-amazon-bedrock-from-canada-with-cross-region-inference/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "Cloudflare's Clairic pulls data from documents faster and cheaper than LLMs",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/cloudflares-clairic-pulls-data-from-documents-faster-and-cheaper-than-llms/",
-          "publishedAt": "2026-10-20"
-        },
-        {
-          "title": "A visit to Samsung’s massive new semiconductor hub",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/20/1145916/dispatch-visit-to-samsung-massive-new-semiconductor-hub/",
-          "publishedAt": "2026-10-20"
         }
       ]
     }
