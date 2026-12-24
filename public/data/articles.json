@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-23T01:07:17.540Z",
+  "updatedAt": "2026-12-24T01:14:12.032Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-24",
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T01:14:12.025Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、AWS Machine Learning、OpenAIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+          "body": "The Decoderから公開された情報です。概要: Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder ."
+        },
+        {
+          "heading": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "body": "AWS Machine Learningから公開された情報です。概要: Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required."
+        },
+        {
+          "heading": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+          "body": "AWS Machine Learningから公開された情報です。概要: Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system."
+        },
+        {
+          "heading": "Anthropic says AI agents now handle roughly half of its AI research work",
+          "body": "The Decoderから公開された情報です。概要: New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder ."
+        },
+        {
+          "heading": "An update on OpenAI’s approach to safety cases",
+          "body": "OpenAIから公開された情報です。概要: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "AWS Machine Learning",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-23",
       "date": "2026-12-23",
@@ -6061,109 +6164,6 @@
           "title": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
           "source": "AWS Machine Learning",
           "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
-          "publishedAt": "2026-10-22"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-23",
-      "date": "2026-10-23",
-      "generatedAt": "2026-10-22T23:54:51.833Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、arXiv AI、MIT Technology Review AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI training session APIs let you write your own LLM training loop (SFT, RL, or custom objectives) in a Python script while the service runs the GPUs. This post introduces the programming model and three SDK clients, then walks through a GRPO loop on GSM8K and a reinforcement learning workload on competitive programming."
-        },
-        {
-          "heading": "Navalia: Advancing Cowork Agents through Verifiable Task Synthesis and Long-Horizon Post-Training",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.26887v1 Announce Type: new Abstract: Large language model (LLM) agents are evolving from conversational assistants into Cowork Agents capable of autonomous planning, tool use, and complex task execution. Financial analysis requires these agents to integrate cross-document evidence and perform multistep numerical reasoning, but expert task authoring is costly, while direct LLM synthesis struggles to produce challenging tasks with reliable answers. We introduce Navalia, a framework for Cowork Agents that combines verifiable task synthesis with long-horizon post-training. Using corporate financial reports as its data source, Navalia semantically selects supporting evidence from complete fact sets and constructs executable computation chains to generate analytical tasks with traceable evidence and actual data dependencies between steps. We further use independent LLM review and pr"
-        },
-        {
-          "heading": "The Foundations of Scalable AI",
-          "body": "MIT Technology Review AIから公開された情報です。概要: A scalable AI system requires a strong foundation. Data, engineering, platforms, operating models, and governance must converge to work as one. This session from MIT Technology Review’s EmTech Future conference explores what it takes to build that foundation in a highly regulated environment and how a responsible, trustworthy implementation can turn emerging capabilities, including agentic…"
-        },
-        {
-          "heading": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI serverless model customization now includes training sessions, generally available today. You write and coordinate your own post-training loop (custom loss functions, reward signals, or multi-turn reinforcement learning) while SageMaker AI handles GPU allocation, distributed execution, fault recovery, and checkpoint storage."
-        },
-        {
-          "heading": "AI’s hidden storage bill: What inference leaves behind",
-          "body": "MIT Technology Review AIから公開された情報です。概要: Ask most executives to picture the cost of AI and they’ll likely see GPUs—racks of accelerators with gigawatts of power—and a waitlist for silicon. But that picture leaves something out: Data storage costs. What happens to data after a model responds? Much of the back-end data that’s generated—from billions of daily prompts, images, and videos—needs…"
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "arXiv AI",
-        "MIT Technology Review AI"
-      ],
-      "sources": [
-        {
-          "title": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/write-your-own-training-loop-without-managing-gpus-with-amazon-sagemaker-training-sessions/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Navalia: Advancing Cowork Agents through Verifiable Task Synthesis and Long-Horizon Post-Training",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.26887",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "The Foundations of Scalable AI",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "AI’s hidden storage bill: What inference leaves behind",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146948/ais-hidden-storage-bill-what-inference-leaves-behind/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "MedPAO-Assist: Edge-Deployable, Modality-Aware Agentic AI for Radiology Report Structuring",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.26913",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Industrial Agentic AI: LLM-Driven New-Generation Agents for Smart Manufacturing",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.26941",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "MAMath-Bench: Process-Aware and Robust Evaluation of Multimodal Multi-Agent Mathematical Reasoning",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.26943",
           "publishedAt": "2026-10-22"
         }
       ]
