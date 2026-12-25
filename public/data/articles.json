@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-24T01:14:12.032Z",
+  "updatedAt": "2026-12-25T01:08:00.599Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-25",
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T01:08:00.597Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、AWS Machine Learning、OpenAIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+          "body": "The Decoderから公開された情報です。概要: Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder ."
+        },
+        {
+          "heading": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "body": "AWS Machine Learningから公開された情報です。概要: Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+        },
+        {
+          "heading": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "body": "AWS Machine Learningから公開された情報です。概要: Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required."
+        },
+        {
+          "heading": "An update on OpenAI’s approach to safety cases",
+          "body": "OpenAIから公開された情報です。概要: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+        },
+        {
+          "heading": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+          "body": "The Decoderから公開された情報です。概要: OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "AWS Machine Learning",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-24",
       "date": "2026-12-24",
@@ -6062,109 +6165,6 @@
           "source": "OpenAI",
           "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
           "publishedAt": "2026-10-23"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-24",
-      "date": "2026-10-24",
-      "generatedAt": "2026-10-23T23:46:30.201Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、The Decoder、arXiv AI、MIT Technology Review AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI training session APIs let you write your own LLM training loop (SFT, RL, or custom objectives) in a Python script while the service runs the GPUs. This post introduces the programming model and three SDK clients, then walks through a GRPO loop on GSM8K and a reinforcement learning workload on competitive programming."
-        },
-        {
-          "heading": "Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring",
-          "body": "The Decoderから公開された情報です。概要: External auditors from METR and Redwood Research spent three weeks on-site at OpenAI examining the company's internal monitoring system for AI agents and found significant gaps, with up to 25 percent of agent traffic from models at the GPT-5.5 class and above going unmonitored. OpenAI redacted large portions of the 61-page report, and only a summary is publicly available. The article Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring appeared first on The Decoder ."
-        },
-        {
-          "heading": "Multi-Turn Reinforcement Learning on Amazon SageMaker AI: A hands-on guide",
-          "body": "AWS Machine Learningから公開された情報です。概要: Multi-Turn Reinforcement Learning (MTRL) on Amazon SageMaker AI trains models on the outcome of a whole multi-step task rather than labeled steps. This hands-on guide walks the full pipeline using Wordle: deploying the agent and reward on Amazon Bedrock AgentCore, preparing the dataset, training, and evaluating at serving settings."
-        },
-        {
-          "heading": "Scaling in Games: Continued Pre-Training For Embodied Agents In Diverse Virtual Worlds",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.28698v1 Announce Type: new Abstract: Scaling data, diversity and model capacity has improved embodied learning in physical environments, where diverse experiences remain grounded in shared physical laws. Whether these gains extend to virtual worlds with different visual styles, dynamics, controls, and objectives remains unclear. We investigate this question through a controlled study of continued pre-training (CPT) across three axes: data volume, diversity, and model size. Our 120 training configurations span four model sizes from 0.8B to 27B, six data budgets from 50 to 1,600 hours, and five mixtures ranging from Minecraft-only data to diverse multi-world corpora. We assess performance and generalization using three-level validation losses and gameplay benchmarks from in-corpus worlds to unseen worlds. Our results show: (1) more data improves in-corpus performance, diversity "
-        },
-        {
-          "heading": "Decision language models as affordable and rapid alternatives to LLM judges of clinical generative AI",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.28826v1 Announce Type: new Abstract: Automated judges of clinical artificial intelligence (AI) outputs are necessary, but large language model (LLM) judges are costly and slow at scale. We compared Jev, a decision language model that returns structured judgments, with frontier and open-weight LLM judges in four use cases. On 118 pediatric answers, Jev's agreement with physicians' ordinal quality ratings (Gwet's AC2 0.50; expected score 0.53) matched or exceeded that of seven of 12 LLM judges, including frontier models, Claude Opus 5.5 (0.49) and GPT-6 (0.38). On physician-graded binary HealthBench criteria, Jev matched or exceeded four of six LLM judges. On MedHELM's open-ended tasks, Jev's agreement with a three-LLM jury approached or exceeded the jurors' internal agreement. On HealthBench Professional, Jev matched the benchmark's reference judge, GPT-5.4, on 91% of criteria "
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "The Decoder",
-        "arXiv AI"
-      ],
-      "sources": [
-        {
-          "title": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/write-your-own-training-loop-without-managing-gpus-with-amazon-sagemaker-training-sessions/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/three-week-on-site-audit-at-openai-reveals-major-gaps-in-ai-safety-monitoring/",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "Multi-Turn Reinforcement Learning on Amazon SageMaker AI: A hands-on guide",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/multi-turn-reinforcement-learning-on-amazon-sagemaker-ai-a-hands-on-guide/",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "Scaling in Games: Continued Pre-Training For Embodied Agents In Diverse Virtual Worlds",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.28698",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "Decision language models as affordable and rapid alternatives to LLM judges of clinical generative AI",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.28826",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "Speedrunning Relational Foundation Model Pretraining",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.28855",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "The Foundations of Scalable AI",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
-          "publishedAt": "2026-10-22"
         }
       ]
     }
