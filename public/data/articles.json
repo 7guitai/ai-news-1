@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-25T01:08:00.599Z",
+  "updatedAt": "2026-12-26T00:58:11.927Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-26",
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-26T00:58:11.924Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、arXiv AI、AWS Machine Learningなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "body": "The Decoderから公開された情報です。概要: Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder ."
+        },
+        {
+          "heading": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned"
+        },
+        {
+          "heading": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+          "body": "The Decoderから公開された情報です。概要: Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder ."
+        },
+        {
+          "heading": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+          "body": "The Decoderから公開された情報です。概要: Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder ."
+        },
+        {
+          "heading": "(Why) Are AI Models Dishonest?",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threat"
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "arXiv AI",
+        "AWS Machine Learning"
+      ],
+      "sources": [
+        {
+          "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37840",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "(Why) Are AI Models Dishonest?",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37768",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "Rethinking Abstraction in AI",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37879",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+          "publishedAt": "2026-12-25"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-25",
       "date": "2026-12-25",
@@ -6062,109 +6165,6 @@
           "source": "MIT Technology Review AI",
           "url": "https://www.technologyreview.com/2026/10/22/1146948/ais-hidden-storage-bill-what-inference-leaves-behind/",
           "publishedAt": "2026-10-22"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-25",
-      "date": "2026-10-25",
-      "generatedAt": "2026-10-24T22:58:32.108Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、The Decoder、MIT Technology Review AI、OpenAIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI training session APIs let you write your own LLM training loop (SFT, RL, or custom objectives) in a Python script while the service runs the GPUs. This post introduces the programming model and three SDK clients, then walks through a GRPO loop on GSM8K and a reinforcement learning workload on competitive programming."
-        },
-        {
-          "heading": "Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring",
-          "body": "The Decoderから公開された情報です。概要: External auditors from METR and Redwood Research spent three weeks on-site at OpenAI examining the company's internal monitoring system for AI agents and found significant gaps, with up to 25 percent of agent traffic from models at the GPT-5.5 class and above going unmonitored. OpenAI redacted large portions of the 61-page report, and only a summary is publicly available. The article Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring appeared first on The Decoder ."
-        },
-        {
-          "heading": "Multi-Turn Reinforcement Learning on Amazon SageMaker AI: A hands-on guide",
-          "body": "AWS Machine Learningから公開された情報です。概要: Multi-Turn Reinforcement Learning (MTRL) on Amazon SageMaker AI trains models on the outcome of a whole multi-step task rather than labeled steps. This hands-on guide walks the full pipeline using Wordle: deploying the agent and reward on Amazon Bedrock AgentCore, preparing the dataset, training, and evaluating at serving settings."
-        },
-        {
-          "heading": "The Foundations of Scalable AI",
-          "body": "MIT Technology Review AIから公開された情報です。概要: A scalable AI system requires a strong foundation. Data, engineering, platforms, operating models, and governance must converge to work as one. This session from MIT Technology Review’s EmTech Future conference explores what it takes to build that foundation in a highly regulated environment and how a responsible, trustworthy implementation can turn emerging capabilities, including agentic…"
-        },
-        {
-          "heading": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI serverless model customization now includes training sessions, generally available today. You write and coordinate your own post-training loop (custom loss functions, reward signals, or multi-turn reinforcement learning) while SageMaker AI handles GPU allocation, distributed execution, fault recovery, and checkpoint storage."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "The Decoder",
-        "MIT Technology Review AI"
-      ],
-      "sources": [
-        {
-          "title": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/write-your-own-training-loop-without-managing-gpus-with-amazon-sagemaker-training-sessions/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/three-week-on-site-audit-at-openai-reveals-major-gaps-in-ai-safety-monitoring/",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "Multi-Turn Reinforcement Learning on Amazon SageMaker AI: A hands-on guide",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/multi-turn-reinforcement-learning-on-amazon-sagemaker-ai-a-hands-on-guide/",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "The Foundations of Scalable AI",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "OpenAI's isolated AI agents found ways to talk to each other through CPU cache",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache/",
-          "publishedAt": "2026-10-24"
-        },
-        {
-          "title": "AI’s hidden storage bill: What inference leaves behind",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146948/ais-hidden-storage-bill-what-inference-leaves-behind/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Securing our frontier model training environment",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-          "publishedAt": "2026-10-23"
         }
       ]
     }
