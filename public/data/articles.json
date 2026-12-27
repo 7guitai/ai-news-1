@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-26T00:58:11.927Z",
+  "updatedAt": "2026-12-27T00:25:27.847Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-27",
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T00:25:27.838Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "arXiv AI、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the cla"
+        },
+        {
+          "heading": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+          "body": "The Decoderから公開された情報です。概要: Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder ."
+        },
+        {
+          "heading": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "body": "arXiv AIから公開された情報です。概要: arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the m"
+        },
+        {
+          "heading": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "body": "The Decoderから公開された情報です。概要: Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder ."
+        },
+        {
+          "heading": "Researchers test AI agents on cloning popular open-source software without source code",
+          "body": "The Decoderから公開された情報です。概要: ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "arXiv AI",
+        "The Decoder"
+      ],
+      "sources": [
+        {
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.39837",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "Researchers test AI agents on cloning popular open-source software without source code",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.39836",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.39856",
+          "publishedAt": "2026-12-26"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-26",
       "date": "2026-12-26",
@@ -6062,109 +6164,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.31916",
           "publishedAt": "2026-10-26"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-26",
-      "date": "2026-10-26",
-      "generatedAt": "2026-10-25T23:03:56.076Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "The Decoder、AWS Machine Learning、MIT Technology Review AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "OpenMobile-2 proves open-source smartphone agents can rival proprietary models",
-          "body": "The Decoderから公開された情報です。概要: Smartphone agents don't get better by processing more data. They improve by training on as many different apps as possible. The researchers behind OpenMobile-2 built an open training environment with more than 110 applications, including 35 replicas of popular apps. On real Android devices, their model scores highest among open agents, the authors say. The article OpenMobile-2 proves open-source smartphone agents can rival proprietary models appeared first on The Decoder ."
-        },
-        {
-          "heading": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "body": "AWS Machine Learningから公開された情報です。概要: Amazon SageMaker AI training session APIs let you write your own LLM training loop (SFT, RL, or custom objectives) in a Python script while the service runs the GPUs. This post introduces the programming model and three SDK clients, then walks through a GRPO loop on GSM8K and a reinforcement learning workload on competitive programming."
-        },
-        {
-          "heading": "Multi-Turn Reinforcement Learning on Amazon SageMaker AI: A hands-on guide",
-          "body": "AWS Machine Learningから公開された情報です。概要: Multi-Turn Reinforcement Learning (MTRL) on Amazon SageMaker AI trains models on the outcome of a whole multi-step task rather than labeled steps. This hands-on guide walks the full pipeline using Wordle: deploying the agent and reward on Amazon Bedrock AgentCore, preparing the dataset, training, and evaluating at serving settings."
-        },
-        {
-          "heading": "Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra",
-          "body": "The Decoderから公開された情報です。概要: Nvidia's new data engine Flora labels one hour of robot video for 72 cents instead of $88 with GPT-6 Astra, while scoring slightly higher on quality. The open system, built on three fine-tuned Qwen3.5 models, catches errors in robot actions far more reliably than any competitor but sometimes falls short on descriptive accuracy. Nvidia is positioning Flora as a key piece of its strategy to control the entire robotics value chain. The article Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra appeared first on The Decoder ."
-        },
-        {
-          "heading": "Anthropic says one AI agent beats many subagents now that models can handle complexity alone",
-          "body": "The Decoderから公開された情報です。概要: Anthropic says companies should evaluate whether they can consolidate sub-agents into a single agent that loads context on demand. In one architecture comparison, the single-agent setup ran about twice as fast. Anthropic has published a migration kit on GitHub to help teams make the transition. The article Anthropic says one AI agent beats many subagents now that models can handle complexity alone appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "The Decoder",
-        "AWS Machine Learning",
-        "MIT Technology Review AI"
-      ],
-      "sources": [
-        {
-          "title": "OpenMobile-2 proves open-source smartphone agents can rival proprietary models",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openmobile-2-proves-open-source-smartphone-agents-can-rival-proprietary-models/",
-          "publishedAt": "2026-10-25"
-        },
-        {
-          "title": "Write your own training loop — without managing GPUs — with Amazon SageMaker training session APIs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/write-your-own-training-loop-without-managing-gpus-with-amazon-sagemaker-training-sessions/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Multi-Turn Reinforcement Learning on Amazon SageMaker AI: A hands-on guide",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/multi-turn-reinforcement-learning-on-amazon-sagemaker-ai-a-hands-on-guide/",
-          "publishedAt": "2026-10-23"
-        },
-        {
-          "title": "Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/nvidia-open-sources-flora-to-make-robot-video-labeling-125x-cheaper-than-gpt-6-astra/",
-          "publishedAt": "2026-10-25"
-        },
-        {
-          "title": "Anthropic says one AI agent beats many subagents now that models can handle complexity alone",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-says-one-ai-agent-beats-many-subagents-now-that-models-can-handle-complexity-alone/",
-          "publishedAt": "2026-10-25"
-        },
-        {
-          "title": "The Foundations of Scalable AI",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
-          "publishedAt": "2026-10-22"
-        },
-        {
-          "title": "AI’s hidden storage bill: What inference leaves behind",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/10/22/1146948/ais-hidden-storage-bill-what-inference-leaves-behind/",
-          "publishedAt": "2026-10-22"
         }
       ]
     }
