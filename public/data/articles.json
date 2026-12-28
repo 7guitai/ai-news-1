@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-27T00:25:27.847Z",
+  "updatedAt": "2026-12-28T00:44:35.743Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-28",
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28T00:44:35.740Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "The Decoder、AWS Machine Learningなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+          "body": "The Decoderから公開された情報です。概要: Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder ."
+        },
+        {
+          "heading": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "body": "The Decoderから公開された情報です。概要: Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder ."
+        },
+        {
+          "heading": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "body": "The Decoderから公開された情報です。概要: Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder ."
+        },
+        {
+          "heading": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+          "body": "The Decoderから公開された情報です。概要: In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder ."
+        },
+        {
+          "heading": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "body": "The Decoderから公開された情報です。概要: OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "The Decoder",
+        "AWS Machine Learning"
+      ],
+      "sources": [
+        {
+          "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+          "publishedAt": "2026-12-27"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-27",
       "date": "2026-12-27",
@@ -6061,109 +6163,6 @@
           "source": "arXiv AI",
           "url": "https://arxiv.org/abs/2610.33103",
           "publishedAt": "2026-10-27"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-27",
-      "date": "2026-10-27",
-      "generatedAt": "2026-10-27T00:16:10.569Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "arXiv AI、AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.31918v1 Announce Type: new Abstract: Distilling interactive LLM agents requires choosing between teacher-generated demonstrations and student-generated experience, corresponding broadly to off-policy and on-policy distillation. While both have proven effective, we argue that this distinction is inherently hierarchical: the policy that induces an interaction history need not be the same as the policy that generates the token prefix of the current action. We introduce a hierarchical agent distillation framework that formalizes these two levels of on-policiness and enables explicit control over their pairing, mixture proportions, and training schedule. We study this problem through self-distillation, where a frozen teacher has access to task guidance unavailable to the student, and conduct a three-stage controlled study across three models and four interactive environments. We fi"
-        },
-        {
-          "heading": "Don't Forget What You Just Learned: Self-Directed Repair Turns Agent Mistakes Into Lasting Lessons",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.31846v1 Announce Type: new Abstract: Intelligent agents should learn from their mistakes so that experience leads to continuous improvement. Yet today's agents recover from a mistake only temporarily: in-context reflections are easily forgotten across sessions and compete for limited context, while full-parameter fine-tuning is expensive and can interfere with existing capabilities. We introduce Self-Direction, a mechanism for agents to learn from mistakes that combines the benefits of temporary in-context retries and policy updates. When an agent fails a task, it reflects on its own trajectory in order to extract a lesson and immediately distills it into a lightweight low-rank adapter. By keeping the original weights frozen, Self-Direction prevents adapter training from overwriting base-model parameters while training additional parameters equivalent to ~0.02% of the base mod"
-        },
-        {
-          "heading": "TACS-RF: Tool-driven Agentic Circuit Synthesis of RF and mmWave Modules",
-          "body": "arXiv AIから公開された情報です。概要: arXiv:2610.31882v1 Announce Type: new Abstract: We present the framework of TACS-RF - a Tool-driven Agentic Circuit Synthesis of RF and mmWave modules. In this framework, a large-language-model (LLM) coding agent (Claude Opus 4.8) directly drives industry-standard electronic-design-automation (EDA) tools such as Cadence Virtuoso/Spectre, Calibre, Cadence EMX, and Ansys HFSS to design RF and mmWave modules. We validate the framework through the agentic design of a 240-251 GHz sub-THz transmitter in a 90 nm SiGe BiCMOS process. The agent semi-autonomously designed the sub-blocks including a 60 GHz push-push Colpitts VCO with second-harmonic extraction, multistage differential cascode power drivers, a push-push frequency doubler, a differential bowtie antenna, and all the interstage matching networks. The transmitter chain with parasitic-extracted devices and EM-verified passives delivers +"
-        },
-        {
-          "heading": "Fleet-wide computer vision lifecycle at the edge with SageMaker SDK v3",
-          "body": "AWS Machine Learningから公開された情報です。概要: Fleet-wide computer vision needs a model per camera, not one model for the whole fleet. This post presents a working Amazon SageMaker SDK v3 reference architecture that trains, quality-gates, compiles per-camera models with SageMaker Neo, and versions thousands of them, with an AWS Step Functions layer pacing fleet-scale retraining within account quotas."
-        },
-        {
-          "heading": "Researchers find six patterns that make AI text so exhausting to read",
-          "body": "The Decoderから公開された情報です。概要: A study from New York University and the University of Texas at Austin shows that frontier language models systematically overuse linguistic patterns that are hard for humans to parse. The researchers trace the problem to training on code and math, where correctness gets rewarded but clarity doesn't. Smaller models, by contrast, write more like humans. The article Researchers find six patterns that make AI text so exhausting to read appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "arXiv AI",
-        "AWS Machine Learning",
-        "The Decoder"
-      ],
-      "sources": [
-        {
-          "title": "Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.31918",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "Don't Forget What You Just Learned: Self-Directed Repair Turns Agent Mistakes Into Lasting Lessons",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.31846",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "TACS-RF: Tool-driven Agentic Circuit Synthesis of RF and mmWave Modules",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.31882",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "Fleet-wide computer vision lifecycle at the edge with SageMaker SDK v3",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/fleet-wide-computer-vision-lifecycle-at-the-edge-with-sagemaker-sdk-v3/",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "Researchers find six patterns that make AI text so exhausting to read",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/researchers-find-six-patterns-that-make-ai-text-so-exhausting-to-read/",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "Groundhog Day for AI agents: Prompt caching patterns for using OpenAI models on Amazon Bedrock",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/groundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock/",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "Phronix: The Capability-Centric Learning Paradigm for Agents",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.31789",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "title": "Permission to Retry: A Study of Authorization and Recovery in AI Agent Workflows",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.31916",
-          "publishedAt": "2026-10-26"
         }
       ]
     }
