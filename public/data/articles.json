@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-29T03:30:52.557Z",
+  "updatedAt": "2026-12-30T01:47:09.974Z",
   "articles": [
+    {
+      "id": "ai-news-2026-12-30",
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30T01:47:09.972Z",
+      "title": "今日のAIニュース総覧",
+      "dek": "AWS Machine Learning、The Decoderなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
+      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
+      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
+      "details": [
+        {
+          "heading": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+          "body": "AWS Machine Learningから公開された情報です。概要: Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant."
+        },
+        {
+          "heading": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+          "body": "The Decoderから公開された情報です。概要: The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder ."
+        },
+        {
+          "heading": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+          "body": "AWS Machine Learningから公開された情報です。概要: How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity."
+        },
+        {
+          "heading": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "body": "AWS Machine Learningから公開された情報です。概要: Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session."
+        },
+        {
+          "heading": "Hacker steals code from two of Google's Gemini AI models",
+          "body": "The Decoderから公開された情報です。概要: Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder ."
+        }
+      ],
+      "watchPoints": [
+        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
+        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
+        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
+      ],
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
+        },
+        {
+          "term": "AIエージェント",
+          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
+        }
+      ],
+      "tags": [
+        "AIニュース",
+        "日次ダイジェスト",
+        "AWS Machine Learning",
+        "The Decoder"
+      ],
+      "sources": [
+        {
+          "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "Reuse Layer: What compounds when AI engineers leave the room",
+          "source": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+          "publishedAt": "2026-12-29"
+        }
+      ]
+    },
     {
       "id": "ai-news-2026-12-29",
       "date": "2026-12-29",
@@ -6059,109 +6161,6 @@
           "source": "OpenAI",
           "url": "https://openai.com/index/legora",
           "publishedAt": "2026-10-28"
-        }
-      ]
-    },
-    {
-      "id": "ai-news-2026-10-29",
-      "date": "2026-10-29",
-      "generatedAt": "2026-10-29T00:39:43.357Z",
-      "title": "今日のAIニュース総覧",
-      "dek": "AWS Machine Learning、The Decoder、OpenAI、arXiv AIなどの新着情報を横断し、今日確認すべきAI関連トピックを整理しました。",
-      "summary": "本日の自動収集では、主要なAI企業・研究組織・技術メディアのフィードから新着情報を取得しました。OpenAI APIキーが未設定のため、この記事は出典のタイトルと概要をもとにした簡易版です。詳細な本文生成を有効にすると、各ニュースの背景、利用者や開発者への影響、次に注目すべき論点まで踏み込んだ記事になります。",
-      "whyItMatters": "AIの動向は、モデルの能力向上だけでなく、価格、企業導入、安全性、著作権、規制、半導体、クラウド基盤まで広く波及します。毎日の小さな発表を追うことで、数週間後に大きな変化として見える兆候を早く捉えられます。",
-      "details": [
-        {
-          "heading": "Building an Agentic AI Platform on Amazon Bedrock AgentCore",
-          "body": "AWS Machine Learningから公開された情報です。概要: Stand up a governed, multi-account Agentic AI Platform on Amazon Bedrock AgentCore. This post walks through the architecture and an open-source reference blueprint: the operating model, control plane, per-Workstream cells, separate inference and tool gateways, and a CI/CD evaluation pipeline that gates each agent before production."
-        },
-        {
-          "heading": "Distributed training with Ray Train DLCs and EFA on EKS",
-          "body": "AWS Machine Learningから公開された情報です。概要: The Ray Train Deep Learning Container ships the full CUDA-through-EFA stack, so you build no image. This post walks through a reproducible sample that fine-tunes Qwen2.5-1.5B with PyTorch FSDP across eight GPUs on two EFA-enabled g6.12xlarge instances on Amazon EKS, using the container exactly as published."
-        },
-        {
-          "heading": "Google Deepmind releases Gemini 4 Carbon just two weeks after Argon with gains across the board",
-          "body": "The Decoderから公開された情報です。概要: Just two weeks after Gemini 4 Argon, Google DeepMind is releasing Gemini 4 Carbon, which tops the Artificial Analysis Intelligence Index v5 with 59 points. Google says the model is built for extended agent workflows and the full cyber defense lifecycle. Because of those advanced security capabilities, access is limited to selected security experts at first. The article Google Deepmind releases Gemini 4 Carbon just two weeks after Argon with gains across the board appeared first on The Decoder ."
-        },
-        {
-          "heading": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-          "body": "OpenAIから公開された情報です。概要: OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex."
-        },
-        {
-          "heading": "AI agents hacked Anthropic, maker of arguably the most capable AI models for cyberdefense",
-          "body": "The Decoderから公開された情報です。概要: Cybersecurity startup Cathedral used AI agents to break into Anthropic's internal systems through third-party software as part of a bug bounty program. Anthropic confirmed access to sales, HR, and IT data but disputes how deep the breach went. The incident shows how vulnerable even leading AI labs are through their external software dependencies. The article AI agents hacked Anthropic, maker of arguably the most capable AI models for cyberdefense appeared first on The Decoder ."
-        }
-      ],
-      "watchPoints": [
-        "同じテーマが複数社から出ている場合、市場全体の方向転換を示している可能性があります。",
-        "モデル発表は、価格、API制限、利用規約、対象地域もあわせて確認すると実務判断に使いやすくなります。",
-        "規制や安全性のニュースは、短期の機能追加よりも導入計画への影響が大きくなる場合があります。"
-      ],
-      "glossary": [
-        {
-          "term": "基盤モデル",
-          "description": "大量のデータで事前学習され、文章生成や画像理解など複数用途に使えるAIモデルです。"
-        },
-        {
-          "term": "AIエージェント",
-          "description": "目標に向けて情報取得、判断、ツール操作を組み合わせて進めるAIシステムです。"
-        }
-      ],
-      "tags": [
-        "AIニュース",
-        "日次ダイジェスト",
-        "AWS Machine Learning",
-        "The Decoder",
-        "OpenAI"
-      ],
-      "sources": [
-        {
-          "title": "Building an Agentic AI Platform on Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/building-an-agentic-ai-platform-on-amazon-bedrock-agentcore/",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "Distributed training with Ray Train DLCs and EFA on EKS",
-          "source": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/distributed-training-with-ray-train-dlcs-and-efa-on-eks/",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "Google Deepmind releases Gemini 4 Carbon just two weeks after Argon with gains across the board",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/google-deepmind-releases-gemini-4-carbon-just-two-weeks-after-argon-with-gains-across-the-board/",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "AI agents hacked Anthropic, maker of arguably the most capable AI models for cyberdefense",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-agents-hacked-anthropic-maker-of-arguably-the-most-capable-ai-models-for-cyberdefense/",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "Legora is building the agentic operating system for legal work",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/legora",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "Enhancing Deep Learning Model Performance through Data Generation Strategies: Classification of Olive Tree Diseases",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2610.35984",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "title": "Retell uses OpenAI models to help power 100M monthly calls",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/retell-ai",
-          "publishedAt": "2026-10-27"
         }
       ]
     }
